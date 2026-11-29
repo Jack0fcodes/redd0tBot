@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1y8mm3f",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Classic_Awareness737",
+    "title": "[PAID] Looking for a 3D Environment Artist to Reimagine Maps for a Low-Poly Fantasy MMORPG",
+    "content": "[PAID] Looking for a 3D Environment Artist to Reimagine Maps for a Low-Poly Fantasy MMORPG\n\nHey everyone! I’m looking for a **3D Environment Artist or Level Artist** to create new versions of maps for a fantasy MMORPG that runs in browsers and on mobile.\n\n**The original maps will serve as concept references** for each area’s theme, atmosphere, and role in the game. You’ll have creative freedom to reinterpret those ideas and design new routes, buildings, and landmarks. Each map should have **its own layout and original visual elements** while staying true to the game’s classic early-2000s medieval fantasy look. **All models and textures must be created from scratch.**\n\n**What the work involves**\n\n* Build complete, playable maps from initial blockout through final scene assembly.\n* Model buildings, vegetation, rocks, and props in a low-poly style with hand-painted textures.\n* Optimize the maps for browser and mobile performance.\n* Deliver editable source files and **GLB/glTF** exports for our **Three.js** engine.\n\nExperience building **MMORPG zones, RPG towns, or dungeons** is a plus. If you’re interested, please DM me with **one or two examples of complete maps or environments**, what you personally worked on, your availability, and your rates.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1y8mm3f/paid_looking_for_a_3d_environment_artist_to/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-11-29T19:06:02Z"
+  },
+  {
     "post_id": "1y8m5u9",
     "platform": "Reddit",
     "source": "r/artcommissions",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-24T19:53:48Z"
-  },
-  {
-    "post_id": "1y4mdgd",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/Carolinems1",
-    "title": "[HIRING] NO AI ! oil painting of 3 dogs, budget ~$1k but flexible, by 12/25?",
-    "content": "[HIRING] NO AI ! oil painting of 3 dogs, budget ~$1k but flexible, by 12/25?\n\nI have a bunch of photos to use as references, but not one of all 3 together to copy, so this would probably entail cobbling together bits from different photos.\n\nThe goal would be a finished oil painting (maybe framed if that's doable?) shipped to Virginia by 12/25, but if that's unreasonable just let me know! I have no clue how long this sort of thing usually takes.",
-    "url": "https://reddit.com/r/artcommissions/comments/1y4mdgd/hiring_no_ai_oil_painting_of_3_dogs_budget_1k_but/",
-    "quality": "High Quality",
-    "budget": "$1",
-    "created_at": "2026-11-24T19:29:22Z"
   }
 ]
