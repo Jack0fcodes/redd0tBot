@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1y9274g",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/FlimangoNotFlamingo",
+    "title": "Hiring pixel artist for hair",
+    "content": "Hiring pixel artist for hair\n\nWe are making a life-sim game for which we need pixel art assets. We are currently looking for someone to draw hair for our characters, both male and female hairstyles. The players can choose their hair, so we'll need multiple hairstyles. The assets are all in isometric view (though a bit lower than usual). Our character is 90 pixels in total. We’re limiting our colors to a specific palette of about 5 colors. Each hairstyle will have to be drawn in 7 directions. 5 walking directions (we're mirroring to make the full 8 directions out of them) and 2 lying down with the face up.  \nI’ve attached an example of our style (the style for the hair can still be slightly modified, this is just an example we drew ourselves).\n\nWe can pay through paypal or wise. We’d prefer to pay 50% up front, 50% upon delivery to safeguard us a bit from scammers.\n\nIf you’re interested please send me a link to your portfolio along with the answers to the following questions:\n\n* Do we get commercial use for the assets? Can we make derivatives of the items you deliver? (this is a must have for us)\n* Do you use AI in the creation of your assets? (we prefer not obviously, but we have to ask)\n* Give us a high level indication of your pricing. Price per hour (and how much time a hairstyle would cost) or a high level price per asset (in 7 directions). Say we order 20 hairstyles, how much would that cost us? We can always discuss the exact price further, this is just to have an indication. If you do discount for big orders, make sure to let us know, though I do prefer paying asset per asset or in smaller batches (again anti scammer)\n\nThis may grow into a bigger assignment, but we’re deciding as we go which parts we’re outsourcing and which parts we’re doing ourselves.\n\nhttps://preview.redd.it/gkkisrf6ep4i1.png?width=320&amp;format=png&amp;auto=webp&amp;s=d3394aa8671596363ccd716fa7a4d66777e68c23",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1y9274g/hiring_pixel_artist_for_hair/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-11-30T07:40:03Z"
+  },
+  {
     "post_id": "1y902sn",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-25T08:50:15Z"
-  },
-  {
-    "post_id": "1y52blf",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/tenshicomms",
-    "title": "[Hiring] animator for Proj",
-    "content": "[Hiring] animator for Proj\n\nHello!! I need an animator, you must be able to give references of your work (portfolio, etc) and able to replicate the style I need. \n\nYou must also be an adult and not have any restrictions on what you wont draw (ex- Gore, NSFW) this is mandatory.\n\nplease no baby artists! I expect a certain quality of art.\n\nthis project starts with a lower rate until we get the funding off kickstarter, I'd do maybe $90-$100/min of animation &amp; when we get funding you would get a lot more than that &amp; we can talk about what you would want. \n\nMOP: Paypal, Wise, Vgen, Venmo, Cashapp",
-    "url": "https://reddit.com/r/HungryArtists/comments/1y52blf/hiring_animator_for_proj/",
-    "quality": "High Quality",
-    "budget": "$90-100",
-    "created_at": "2026-11-25T08:35:38Z"
   }
 ]
