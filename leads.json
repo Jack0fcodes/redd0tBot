@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1y9ijen",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/MrDbread",
+    "title": "[PAID] Pixel artist / UI artist wanted for a 2D cave runner with bosses (Rock Rush)",
+    "content": "[PAID] Pixel artist / UI artist wanted for a 2D cave runner with bosses (Rock Rush)\n\nHi! I'm making Rock Rush, a 2D pixel-art arcade runner in C# / MonoGame. You run through 4 caves (ice, ember, moss and void), smash rocks and walls, dodge hazards, collect gems, and fight a boss at the end of each cave. It has a shop, gear and augments, skins, pets and a world map. The game works and is fully playable. Now I want it to look as good as it plays.\n\nScreenshots: \n\nWhat I need (open to doing it in parts):\n\nUI kit: panels and frames, buttons, tabs, sliders, a HUD bar and tray, and a cohesive style across all menus (title, shop, gear, settings, map, achievements)\n\nItem icons: about 25 (weapons, abilities, augments, pets)\n\nBoss sprites with animations: an ice bat, a fire dragon and a carnivorous plant (these are placeholder shapes right now)\n\nCave tilesets and backgrounds: floor tiles and layered parallax backgrounds for 4 cave themes\n\nNice to have: hazard sprites (icicles, crystals, mushrooms, vines) and small VFX\n\nSpecs: pixel art for an 854×480 game, 32 px floor tiles. Style references are in the album.\n\n\n\nIm not rich, but im down to give credit and pay if needed!\n\n\n\nNote: A few current backgrounds and art are from [itch.io](http://itch.io) I want them replaced with hand-made art.\n\n\n\nTo apply, send a DM or message my discord Dbread (tag .dbread), with your rates and your availability. Thanks!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1y9ijen/paid_pixel_artist_ui_artist_wanted_for_a_2d_cave/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-11-30T20:14:44Z"
+  },
+  {
     "post_id": "1y9hf32",
     "platform": "Reddit",
     "source": "r/artcommissions",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$100",
     "created_at": "2026-11-25T22:04:26Z"
-  },
-  {
-    "post_id": "1y5k4ex",
-    "platform": "Reddit",
-    "source": "r/Artistsforhire",
-    "author": "u/Postmeridianx",
-    "title": "[Hiring] Surface pattern designer for Pictish-inspired seamless patterns ($100 USD)",
-    "content": "[Hiring] Surface pattern designer for Pictish-inspired seamless patterns ($100 USD)\n\nHi everyone!\n\nWe're a small indie team making a 3D adventure exploration game, and we're looking for a surface pattern designer to create a few seamless background patterns for our visual identity.\n\nThe brief\n\n* Inspired by Pictish symbol stones and Scottish/Celtic carvings\n* Reinterpreted in a clean, minimal, modern way\n* Single-weight line work, tone-on-tone, low contrast\n\nThe patterns will be used as backgrounds for social media, banners, our Steam page and behind our logo.\n\n**Palette:** `#242E36` `#2D4D56` `#276768` `#227A6F` `#229884` \n\n**Deliverables**\n\n* Some research (even tho i already did quite a lot that i'll share) and a first round of sketches\n* 2 to 3 seamless patterns\n* Vector files (SVG or AI) + high-res PNGs\n\n**Budget:** $100 USD\n\nTo apply, you can send in the comments section (please save me some DM flooding haha!) your portoflio i'll read everything (pattern work is a plus)\n\nThank you!",
-    "url": "https://reddit.com/r/Artistsforhire/comments/1y5k4ex/hiring_surface_pattern_designer_for/",
-    "quality": "High Quality",
-    "budget": "$100",
-    "created_at": "2026-11-25T22:03:28Z"
   }
 ]
