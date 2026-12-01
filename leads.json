@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1y9rckf",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/TilemapRoyaleDev",
+    "title": "[PAID] 3D Animator for a football (soccer) game",
+    "content": "[PAID] 3D Animator for a football (soccer) game\n\nHello all! \n\nI'm TomTom, the current lead of Permalloy Studios. It's a small indie studio (really just myself, not sure if it can be called a studio) that's developing the game iSoccer. iSoccer is a 6v6 physics-first, semi-realistic arcade soccer game with no magnet and no glue for the ball. This means every point of contact with the foot is different, the ball actually bounces off you when receiving it, and on the ball movement has a much higher skill ceiling than other soccer games. You can see the basic dribble tech below:\n\n[https://medal.tv/games/imported-clips/clips/o2uP04GVNcAhEbQkc?invite=cr-MSxCdXcsMzI1MjAzMDYy](https://medal.tv/games/imported-clips/clips/o2uP04GVNcAhEbQkc?invite=cr-MSxCdXcsMzI1MjAzMDYy)\n\nI've worked on iSoccer for a little over a year now. The character model you see above is the MKIV, meaning it's the 4th iteration of the games character. \n\n[MKIV Male Character \\(Low Poly\\)](https://preview.redd.it/kz6m972ywu4i1.png?width=871&amp;format=png&amp;auto=webp&amp;s=3a27a4a3f568b615e4085b8af842de03593143aa)\n\nI'm not too happy about the anatomy and there'll be adjustments later, but the skin and hair use custom Arcane-inspired shaders I'm pretty happy of. You will be given a copy of this character, but fully baked so you'll basically just have the rig, textures, and mesh. \n\nI'm currently focusing on improving animation quality and I've tried a lot to improve the dribbling moves. I've made probably five or six different versions of one dribble skill move (the elastico for example) and I'm not satisfied with any of them. \n\n**What I have so far:**\n\n* Movement System (complete with turn-smoothing, leaning, etc)\n* Kicking System (including 7 to 8 different kick animations, mouse-flicking for kicks, curved shots, etc.)\n* Dribble Skill System (including Feints, La Croqueta, Chops, Scissors, Elastico)\n* Receiving System (including animations for different heights like receiving the ball at the head vs the chest)\n* Passing System\n* A training field (currently my personal test map, complete with a NPC defender)\n* Very basic multiplayer system\n   * Hosted through AWS, I was able to test a few 1v1 games, still needs polishing\n\n**Your responsibilities will be:**\n\n* Create and polish animations in Blender using iSoccer's existing character rig\n* Coordinate on animation requirements. Some animations require notify events (UE 5.8) so you'll have to let me know what frames the character makes contact with the ball for example\n* Deliver editable .blend source files and exported .fbx animations following our standard formats. Preferably one .fbx file per animation sequence, the .blend could have multiple.\n* You will not be forced to perform: character modeling, rig creation, Unreal Engine import/exporting, animation-system programming, and/or gameplay implementation. \n* Experience with Blender and Unreal Engine 5 is preferred (I am open to Maya animators)\n* Interaction with the Discord community when possible. We have a server of about 25 playtesters\n\n**Payment Information**\n\nI've thought about how to compensate a paid position role for a while and this is the most fair solution I think I can come up with that balances what I have for my budget and to compensate fairly for quality animations. Your rate will basically be a formula that's like:\n\n**Base Pay + Animation Complexity Rate + Animation Length**\n\nBase Pay will start at $50. We can discuss increasing it to potentially $75 after you've worked with me for two weeks.\n\nAnimation Complexity basically asks how complex is the choreography of the animation. A simple idle animation will have a low rate (1.1x of base pay) while a dribble skill move like the Ronaldo Chop will have a high rate (1.8x). \n\nAnimation Length will be kept at $15 per second. These animations are not long at all, the longest animation I have is \\~2.5 seconds. \n\n*So your maximum payment could be $240* for an animation for example ($75 base pay, 1.8x AC, 2 seconds). \n\nPayment will be done through PayPal. I'm open to using Venmo, but I've had better experiences on PayPal. \n\n**Contact Information**\n\nMessage me your portfolio on discord! itstomtom321 is my user, you can also send me a DM here for any other questions. When messaging, please use the phrase \"I am a human :)\" at the end so I know you read this. \n\nI will ask you to create a sample animation test sequence using my rig for me to gauge your understanding of weight, momentum, easing, and other animation concepts. This animation sequence will be an unusable one for the game. I'm only doing this really because I've had bad experiences with animators from Fiverr and other platforms. \n\nThank you for reading!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1y9rckf/paid_3d_animator_for_a_football_soccer_game/",
+    "quality": "High Quality",
+    "budget": "$50",
+    "created_at": "2026-12-01T02:29:26Z"
+  },
+  {
     "post_id": "1y9oz26",
     "platform": "Reddit",
     "source": "r/artcommission",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-26T05:32:46Z"
-  },
-  {
-    "post_id": "1y5rl96",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/Fattyjay96",
-    "title": "[Hiring] Kaiju Battle. Budget of $80",
-    "content": "[Hiring] Kaiju Battle. Budget of $80\n\nI saw Godzilla Minus One a bit ago and that's put me in the mood for a detailed image of Kaiju fighting. I would like one combatant to be Gigan or destroyah. I'm flexible on monsters and setting but am looking for something violent.",
-    "url": "https://reddit.com/r/artcommissions/comments/1y5rl96/hiring_kaiju_battle_budget_of_80/",
-    "quality": "High Quality",
-    "budget": "$80",
-    "created_at": "2026-11-26T04:12:34Z"
   }
 ]
