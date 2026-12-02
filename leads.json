@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yatyex",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Illustrious_Ad_3852",
+    "title": "[PAID] 3D Artist – rigged game clothing for 4 body types (Blender / UE5)",
+    "content": "[PAID] 3D Artist – rigged game clothing for 4 body types (Blender / UE5)\n\nI'm looking for a 3D artist to make game-ready clothing for my character in Unreal Engine 5.  \nTHE BODY\n\n* MakeHuman base body (MPFB2, Blender) with a 53-bone skeleton. I'll provide the .blend.\n* 4 body types already made as shape keys: Slim, Athletic, Stocky, Big.\n\nWHAT EACH PIECE NEEDS\n\n* Fits all 4 body types with no clipping (one mesh with matching BT\\_ shape keys, or one mesh per body type)\n* Weighted to my skeleton and holds up in running, throwing and bending poses\n* About 10k polys (shoes/caps about 6k), clean UVs, FBX + .blend\n* Plain white textures with primary/secondary/accent color mask areas\n* Athletic, close fit. Sleeves follow the arm. Jerseys are skin-tight with no shoulder pads.\n\nITEMS: V-neck jersey, tee, pullover and zip hoodie, crewneck, athletic shorts, joggers, cleats, snapback, beanie, durag  \nI'd like to start with one paid test piece (the jersey), then do the rest if it goes well.\n\nTO APPLY: DM me your portfolio (rigged/game-ready clothing especially), your price per piece and your turnaround. Full commercial rights required.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yatyex/paid_3d_artist_rigged_game_clothing_for_4_body/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-02T09:09:18Z"
+  },
+  {
     "post_id": "1yaqwqo",
     "platform": "Reddit",
     "source": "r/commissions",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-27T23:13:45Z"
-  },
-  {
-    "post_id": "1y76jac",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Plywooddavid",
-    "title": "[HIRING] Warhammer 40k character image, full body, $50 budget. Personal use.",
-    "content": "[HIRING] Warhammer 40k character image, full body, $50 budget. Personal use.\n\nHello, the character I want to commission, is a female Techpriest.\n\nHer name is Magos Biologis Phaedranis Diamandis. She is a Biologist and medical expert. \n\nShe was born into nobility and maintains a strong degree of her refined, aristocratic appearance and personality, despite also being a genius doctor/surgeon. Her speciality is Juvat and Augmetics. \n\nSo pretty noble lady plus machine cultist plus mad surgeon. Will send the link to my design document if I find an artist(s) I like, and we can negotiate timeframe. Note - would prefer a relatively quick turnaround, ten days or less. \n\nFor obvious reasons, familiarity with the Warhammer 40k setting preferred, but not compulsory.\n\nNote that Techpriests are a very visually busy and intricate design, but I hope the commission sheet will do a good job explaining what I want. \n\nThanks for any interest!",
-    "url": "https://reddit.com/r/HungryArtists/comments/1y76jac/hiring_warhammer_40k_character_image_full_body_50/",
-    "quality": "High Quality",
-    "budget": "$50",
-    "created_at": "2026-11-27T22:56:55Z"
   }
 ]
