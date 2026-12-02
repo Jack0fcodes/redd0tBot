@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yao8uf",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/TheWanderersWay",
+    "title": "[PAID] Looking for Composer / Ambient Sound Designer - PC Indie (Occult idle-incremental game)",
+    "content": "[PAID] Looking for Composer / Ambient Sound Designer - PC Indie (Occult idle-incremental game)\n\nHey Everyone, I return once more!  \n  \nGame details are at the bottom of the post, but I am looking for someone to handle the game's music and ambient soundscape. This would most likely be in the form of:\n\n1. Background music: a set of loopable tracks. This is an idle game, so people leave it running for hours, often in another window so I want the music to hold up under that. \n\n2. Ambient layers: atmosphere that builds as the entity's attention on the player rises. The game already has a layered ambience system driven by that meter, so I need stems that fade in and out cleanly, not only finished tracks.\n\nThe tone should be testrained and unsettling, with some warmth to it. Late night in a cluttered study, with something ominious overhead that hasn't quite noticed you yet. The audio should deepen the dread as the attention rises.\n\n\n\nBusiness-y Details:\n\nDeliverables:\n\nLoop-ready tracks with clean loop points (OGG for in-game, WAV masters)\n\nAmbient stems that layer cleanly\n\nRights: Commercial use in game, trailers and store page for myself.  I have no issue with portfolio use for yourself after it is completed.\n\nTimeline: Within two weeks, if possible, but I am open to furthering that if you communicate well.\n\n  \n\n\nI will only be reviewing comments. DMs and chat requests will NOT be read or answered.  \nComment below with:\n\n A link to your portfolio, ideally atmospheric or dark ambient work\n\n Your usual rate (per track, per minute, or however you normally price)\n\n\n\nGame Details:  \nDear Occupant is an occult incremental game built in Godot. You play an amateur occultist in a house that keeps growing. You gather Lore and summon things from further and further out. The catch is that every summon draws the attention of something vast. Let it climb too high and you break, and the run resets. The writing tries to follow Fallen London and Sunless Sea type, since they are some of my favourite games.\n\n\n\nItch demo: [https://thewanderersway.itch.io/dear-occupant](https://thewanderersway.itch.io/dear-occupant)\n\nSteam page (current art and tone): [https://store.steampowered.com/app/3159580/Dear\\_Occupant/](https://store.steampowered.com/app/3159580/Dear_Occupant/)",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yao8uf/paid_looking_for_composer_ambient_sound_designer/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-02T03:45:22Z"
+  },
+  {
     "post_id": "1yanjrb",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-27T17:57:51Z"
-  },
-  {
-    "post_id": "1y6zmba",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/RobotsDreamofCrypto",
-    "title": "[PAID] Pixel Artist Wanted: Cyberpunk / Nordic Techno-Fantasy Game",
-    "content": "[PAID] Pixel Artist Wanted: Cyberpunk / Nordic Techno-Fantasy Game\n\nI’m the CEO of a music production company and tech firm operating in Norway and the US. We’re building a community hub for artists, musicians, and other creatives, and we’re looking for a pixel artist to help give our game its own visual identity.\n\nWe’ve been using a free asset pack for prototyping. As we move into public beta, we’re ready to replace it with a complete, original asset pack designed specifically for our world.\n\nThe direction is ’80s cyberpunk meets techno-fantasy, with influences from Sámi culture, Norse/Viking history, and other cultural traditions. We’d love to work with someone who’s excited about that mix and can bring their own ideas to it. Familiarity with those cultures and an interest in representing them thoughtfully would be a bonus.\n\n**Our art policy is simple: no generative AI.** We’re commissioning original, human-made artwork, including the concepts and development work behind the finished assets. AI-generated images painted over or converted into pixel art wouldn’t meet that requirement. We do use some local AI for backend automation and code review; we’re transparent about that, and our no-GenAI policy applies to the artwork.\n\nPlease send:\n\n* Your portfolio, especially any relevant pixel art or game assets.\n* A few examples of your process, such as sketches, work-in-progress screenshots, or timelapses.\n* Your rates or preferred pricing structure.\n* Your availability and estimated turnaround.\n\nWe’re aiming to have the asset pack completed before January 2027. Please be upfront about what’s realistic for your schedule so we can discuss the scope and timing properly.\n\nArtists from anywhere are welcome to apply. We do have a preference for artists based in Norway or the wider Nordic region, as we’d like to support local and regional talent whenever possible.\n\nThis is a paid commission, with the possibility of further paid work as the game grows. We’re registered as an AS in Norway and an LLC in the US.\n\nFor reference, here’s the [asset sheet we’re currently using in our prototype, from JSLegendDev’s project](https://github.com/JSLegendDev/Zelda-like-Kaboomjs/blob/master/assets/topdownasset.png).\n\nAnd a shout-out to u/JSLegendDev_ , great work, and his content is well worth checking out!",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1y6zmba/paid_pixel_artist_wanted_cyberpunk_nordic/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-11-27T17:57:37Z"
   }
 ]
