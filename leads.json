@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1ycd4ls",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Middle-Brick-2944",
+    "title": "[PAID] Composer &amp; Sound Designer — UI sounds, foley and music loops for a retro pixel-art fitness adventure (mobile)",
+    "content": "[PAID] Composer &amp; Sound Designer — UI sounds, foley and music loops for a retro pixel-art fitness adventure (mobile)\n\nHey all, my name is Lucas, I'm a career software engineering hands on leader and I've been working on this side project for... longer than I care to admit :) \n\nBut lately I've found some great artists and have what I think is a promising narrative direction.\n\n# The Idea\n\nRunstrike is a story-driven point-and-click adventure that moves forward when you go for a run, walk or ride. Your real-world activity lets you gather resources, travel between locations, find collectibles and uncover clues. The story plays out over days of activity, like old persistent browser games. It's meant as a slower, somewhat tongue in cheek break from the fast-paced, pay-to-win mobile scene.\n\n* **Tone:** Retrofuture aesthetic dealing with themes that should feel relevant, but a bit lighthearted. I draw from NORCO, Thimbleweed Park, VA-11 Hall-A, and Titanium Court as inspiration.\n* **Style:** Retrowave/80s pixel art\n* **Status:** In development in Flutter + Flame, with pixel art in progress.\n\n# What I Need\n\n* **UI sounds:** button bloops, screen wipes, transitions\n* **Foley:** footsteps, ambience, small character sounds (cat meows, etc.)\n* **Activity chimes:** distinct cues during a run/walk/ride that signal different events (item found, milestone hit, etc.). They need to read clearly through headphones over the player's own music or podcast.\n* **Music loops:** seamless loops for the intro, menus and each location\n* **Bonus:** licensing an existing album to play on *Radio Free Meridian*, the in-game radio station\n\nIt's a plus if you run, walk or cycle yourself so you can tell whether this would be fun to play. I use Obsidian and Discord primarily and can often answer questions fairly quick during the day.\n\n# Compensation\n\nI will pay competitive rates, but I'm constrained for the moment due to paying out of pocket. My plan is to get enough of an Act I finished and drive folks to a Patreon, at which point I'd use most of that to budget for visual art and music/sfx for the rest of the story.\n\nDM me or comment with:\n\n* 2–3 music samples (bonus if one is a seamless loop, and if it's synth/retro/playful)\n* A few SFX samples, UI sounds especially (or a game you've shipped)\n* Your rates and how you price (per minute, per asset, or per project)\n* Your usual licensing terms, including whether you'd like to keep soundtrack sales rights\n* Whether you do music, SFX, or both\n\nShortlisted folks will get a small **paid** test (one menu loop + a few UI sounds).\n\nThank you!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ycd4ls/paid_composer_sound_designer_ui_sounds_foley_and/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-04T02:53:43Z"
+  },
+  {
     "post_id": "1yccb2q",
     "platform": "Reddit",
     "source": "r/artcommissions",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-11-29T19:06:02Z"
-  },
-  {
-    "post_id": "1y8m5u9",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/AkagiFTW",
-    "title": "[Hiring] Looking for a Chibi / YouTube Profile Picture &amp; Banner Artist ($150+)",
-    "content": "[Hiring] Looking for a Chibi / YouTube Profile Picture &amp; Banner Artist ($150+)\n\nHeya! \\^\\^\n\nI'm looking to commission a matching chibi-style profile picture and banner for my upcoming YouTube channel. I'm specifically looking for an artist who specializes in chibi artwork, profile pictures, banners and content creator branding.\n\nMy starting budget is around $150, but I'm willing to negotiate upwards if I particularly like your artwork.\n\nAs the artwork will be used for my YouTube channel, commercial usage rights should be included in the agreed price. I'm also interested in establishing a long-term relationship with the artist, as I'll most likely be commissioning additional artwork and channel assets over time.\n\n* Please **DO NOT DM me.** Leave your portfolio in the comments, and I'll reach out to you if I'm interested.\n* Please only comment if your art style matches what I'm looking for. I'm not interested in other art styles for this particular commission.\n* If possible, include examples of your chibi artwork, profile pictures, banners or previous content creator commissions.\n\nLooking forward to seeing your artwork! :)",
-    "url": "https://reddit.com/r/artcommissions/comments/1y8m5u9/hiring_looking_for_a_chibi_youtube_profile/",
-    "quality": "High Quality",
-    "budget": "$150",
-    "created_at": "2026-11-29T18:48:06Z"
   }
 ]
