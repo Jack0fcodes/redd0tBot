@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yennb5",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Darkwynn84",
+    "title": "[HIRING] 3D Animator for Viking PvP/PvE MMO (Unreal Engine): mocap cleanup and retiming, combat transitions, 80 class skills, animal cleanup. Paid.",
+    "content": "[HIRING] 3D Animator for Viking PvP/PvE MMO (Unreal Engine): mocap cleanup and retiming, combat transitions, 80 class skills, animal cleanup. Paid.\n\nWe're building **Skattland: Path to High King**, a Viking Age war MMO in Unreal Engine. It has skill-based directional melee (8 swing angles, matched blocks, feints, counters), siege warfare, clans, and PvP and PvE. We need an animator to help take the combat from \"working\" to \"feels great.\"\n\n**What we need**  \n**Weapon animations:** swords, axes, spears, shields and similar. Idles, swings, blocks, equip/unequip.  \n**Character animation cleanup, retiming and smoothing:** see the example below.  \n**About 80 class skill animations** across 8 classes (Shieldwall Huscarl, Berserker, Seax Stalker, Horse Rider and others). Each is a short, readable, weighty combat move.  \n**Animal animation cleanup and some new animal animations:** horses, aurochs, bears and similar.\n\n**What the cleanup work looks like**  \n*Combat:* We captured a performer doing real HEMA techniques. The movement is authentic, but it doesn't work as-is in a game:  \nMany moves are too fast to read in PvP. We've been slowing them down, but that needs real retiming (anticipation, strike, recovery), not just a speed change.\n\nWe need clean transitions between guard stances, idles and attacks, so moves chain together without popping or snapping.  \nPlayer feedback says some of the historically accurate moves don't *feel* right. We want to rework some toward a more \"classical,\" cinematic style: bigger silhouettes, clearer wind-ups, more weight. Players have to read the animation to time blocks and feints, so readability comes first.  \n*Animals:* The animals have small deviations that need smoothing, mainly ground clearance (feet floating or clipping), foot planting, and cycle consistency.\n\n**What we're looking for**  \nGame animation experience, ideally combat or melee.  \nExperience cleaning up and retiming mocap data.  \nComfort with Unreal Engine animation (retargeting, montages, anim notifies).  \nA feel for weight and timing. Grounded, not floaty.  \nSomeone happy to work from our existing skeleton: \\[skeleton/rig\\].  \nClear communication and milestone-based delivery.\n\n**What we provide**  \nRigged characters and the skeleton.  \nThe current mocap-based animations and reference videos.  \nA spec per animation (direction, length, timing).  \nFast feedback and in-engine testing.\n\n**Pay:** Paid per animation, by type and complexity. Please quote (a) a new attack or skill, (b) mocap cleanup/retiming per animation or per hour, (c) animal cleanup per animal. We're happy to do a **paid test** (2–3 animations) before the larger batch.\n\n**To apply:** Send a portfolio or reel (combat or game animation preferred), your rates, your availability and your software. DM me or reply here.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yennb5/hiring_3d_animator_for_viking_pvppve_mmo_unreal/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-06T23:15:56Z"
+  },
+  {
     "post_id": "1yen3f7",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-02T17:31:32Z"
-  },
-  {
-    "post_id": "1yb0ykq",
-    "platform": "Reddit",
-    "source": "r/commissions",
-    "author": "u/AcepilotZero",
-    "title": "[HIRING] - Vtuber as Dominatrix - SFW - $20 Budget",
-    "content": "[HIRING] - Vtuber as Dominatrix - SFW - $20 Budget\n\nWARNING:  The art I want to commission should be safe-ish for work, but my references very much are not.  I didn't know where to look for dominatrix art other than hentai sites.\n\n---\nI'm looking to commission a picture of indie vtuber Beko Genning, posing atop a generic/placeholder man, wearing a dominatrix outfit.  \n\nInspired by a conversation on her Discord.  \n\n---\nBeko: https://pixhost.cc/gallery/MfbeN  \nHer body shape and face should be as accurate as possible.  \nYou may notice her design is more \"cute\" than \"sexy\"; do not attempt to *make* her sexy.  \n\nThe outfit is skintight latex or leather, black or very dark purple, consisting of: a leotard, elbow gloves, thigh-high high-heel boots, and a riding crop.  Should be fairly conservative as far as fetish gear goes, the kind you might see on network television.\n\nThe man should be generic and low-detail, or even just a placeholder model.  He is mostly serving as furniture.  However, if you have an OC you want to substitute in, that's probably fine.  We can talk about it.  \n\n---\nPOSE:  Beko is standing upright, one foot planted on the man's back. https://pixhost.cc/gallery/D9gVB  \nHer back and neck are straight, and she is holding a riding crop across her chest like so: https://pixhost.cc/gallery/IuDfU  \nShe is looking down her nose at the man with a smug smirk.  \n\n---\nAs stated in the title, I'm hoping to keep this under $20.  \nThis isn't for horny purposes, it's mostly for a bit.  Beko planted the idea in chat's heads, and the contrast of her cute, goofy character with the idea of her being a dominatrix is kind of hilarious.  She *will* be seeing it when it's done.",
-    "url": "https://reddit.com/r/commissions/comments/1yb0ykq/hiring_vtuber_as_dominatrix_sfw_20_budget/",
-    "quality": "High Quality",
-    "budget": "$20",
-    "created_at": "2026-12-02T15:06:54Z"
   }
 ]
