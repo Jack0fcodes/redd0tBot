@@ -1,5 +1,29 @@
 [
   {
+    "post_id": "1yemqdq",
+    "platform": "Reddit",
+    "source": "r/HungryArtists",
+    "author": "u/New_Ratio_9742",
+    "title": "[Hiring] $30+ to bring my OC to life",
+    "content": "[Hiring] $30+ to bring my OC to life\n\nIdeally looking for a full-body sketch from an artist familiar with digitigrade anatomy. Character is a rabbit demihuman, with a mix of human and rabbit traits that makes it challenging to find similar art of.\n\nRabbit: feet/lower legs (digitigrade), tail, ears.\n\nHuman: Everything else.\n\nAdditional features: glowing green rings of light around her irises.\n\nShe was inspired in part by the Viera from FFXII, to give you an idea, although she's 5'4\" and built like a brick shithouse. I do have a reference image (completely optional, please don't downvote me into oblivion) but it's ai-generated, which I know is frowned upon - the purpose of this exercise is to replace it with genuine, human-created art. Usage is entirely personal and noncommercial, including as a thumbnail for various fics I'm writing.\n\nRequested style: realistic or semirealistic fantasy.",
+    "url": "https://reddit.com/r/HungryArtists/comments/1yemqdq/hiring_30_to_bring_my_oc_to_life/",
+    "quality": "High Quality",
+    "budget": "$30",
+    "created_at": "2026-12-06T22:33:59Z"
+  },
+  {
+    "post_id": "1yemnu3",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/RHX_Thain",
+    "title": "[PAID] Default Unity3D Lighting System Overhaul, Visual FX, Sound FX, Etc",
+    "content": "[PAID] Default Unity3D Lighting System Overhaul, Visual FX, Sound FX, Etc\n\n Seeking a Technical Artist or VFX Artist who is interested in helping solve some complex lighting, shader, and destruction effect problems. The lighting woes are documented in the post above!\n\nWe also need:\n\n- 3D Wall &amp; 3D Object destruction effects (shattering metal, dirt crumble, dust motes, debris, etc)\n- Explosions! Of all kinds. Ideally one shader that can scale to various sizes without losing resolution or performance. More abstract and \"hand-rendred looking\" than realistic flames &amp; smoke.\n- Impacts and blood splatters. We have placeholders but could be improved.\n- New shader effects for destruction stages on 2D sprites that are on 3D meshes with projected UVs; a way to shatter the sprite and produce non-rotating, camera facing chunks would help here.\n- Various miscellaneous environmental &amp; interaction effects; fireflies, dust, fog, etc\n- Weather particles and snow / sand accumulation on meshes &amp; terrain\n- Improved water interaction\n- High performance fire effects for massive wildfires in complex scenes\n- Better batching and other operations for particles and effects\n- Improved UI shaders for various UI elements (flow-graphs for supply chains, aim dots, etc.\n\n\n\n\\----\n\nIn addition:\n\nWe also need sound effects &amp; Foley for all of the above, which is an additional job, unless the VFX &amp; Tech Artist also happens to cross class to a high level, lol.\n\n\\----\n\nWe could also use another generalist coder willing to tackle our 3D character animation controller. We have a lot of 3D creatures and no one has time to implement them to the degree of polish we expect without taking time off of more pressing concerns. So an additional programmer with animation state experience would be appreciated. This job would lead to others.\n\n\\----\n\nThe game is very advanced at this point, and coming up on having all the features we need to get started on these effects.\n\nAbsolutely NO AI art. Labor savings using local models to automate tedium and the unavoidable google is kept to a minimum.\n\nPay is 24-30$/hr depending on experience, availability, and timeliness, increasing with time spent with the company. Starting in January 2027.\n\nSubmit through the portal here: [https://radianhelix.com/careers](https://radianhelix.com/careers)\n\n**Discussion here on reddit threads only, all PMs will be ignored &amp; deleted due to mass spam these kinds of posts generate. No Discord messaging attempts either. This first test of following instructions should be considered part of the vetting process.**",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yemnu3/paid_default_unity3d_lighting_system_overhaul/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-06T22:30:42Z"
+  },
+  {
     "post_id": "1yemmkf",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2374,29 +2398,5 @@
     "quality": "High Quality",
     "budget": "$30",
     "created_at": "2026-12-02T13:37:45Z"
-  },
-  {
-    "post_id": "1yax4ll",
-    "platform": "Reddit",
-    "source": "r/DesignJobs",
-    "author": "u/Mobile-Flatworm7428",
-    "title": "[Hiring] Designers to help grow my app",
-    "content": "[Hiring] Designers to help grow my app\n\nI've already finished building it and I'm searching for a team and badly need designers in it as well. Experience doesn't matter much to me.. i just need you to have that creative eye and have a unique perspective and I'm thinking long term.. ( also comes up with creative ideas etcc)\n\nI'm building a self discovery app. Not the vague kind.. one with different levels and journaling, with reflect ai tabs and shows the whole blueprint of who you are.. \n\nIt is still at the version 1 and I have a lot more ideas but I also need designers. Mostly a team.. so if you are interested in this topic or wanna join my team DM me. \n\n( I'm considering sharing equity like a one month trial and then increasing the shares)\n\nAnd I would love to share the screenshot of my app but it doesn't allow pictures",
-    "url": "https://reddit.com/r/DesignJobs/comments/1yax4ll/hiring_designers_to_help_grow_my_app/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-02T12:17:27Z"
-  },
-  {
-    "post_id": "1yawzkp",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/mario_game_dev",
-    "title": "[FORHIRE][Paid] 7 Years EXP - Unity Programmer LF short-term and Long Term Projects(remote)",
-    "content": "[FORHIRE][Paid] 7 Years EXP - Unity Programmer LF short-term and Long Term Projects(remote)",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yawzkp/forhirepaid_7_years_exp_unity_programmer_lf/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-02T12:09:56Z"
   }
 ]
