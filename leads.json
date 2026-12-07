@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yffgl3",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/agpelle",
+    "title": "[PAID] Busco artista para escenas de un RPG móvil postapocalíptico (acepto presupuestos)",
+    "content": "[PAID] Busco artista para escenas de un RPG móvil postapocalíptico (acepto presupuestos)\n\nHola! Estoy desarrollando un RPG de estrategia para móvil, ambientado en un mundo roto, post apocalíptico. Se maneja una base, se combate con héroes con poderes y la base tiene su propia IA, llamada A.R.I.A.  \nBusco un artista que pinte a mano para armar la identidad visual del juego. Para empezar necesito:\n\n* Una escena del Centro de Control de la base (una sala con reactor, tablero con mapa del mundo, túnel, monitor y objetos sobre un escritorio). Cada objeto tiene que venir en su propia capa, porque van a ser tocables.\n* Una escena de inicio de sesión: una figura sola en una ciudad en ruinas.\n\nSi sale bien, después vendrían retratos de héroes y más escenas.  \nEl juego casi no tiene animaciones, así que lo que necesito son ilustraciones estáticas, sin animación ni rig. Si hay algún efecto chico (un brillo, por ejemplo), lo hago yo por código; solo necesito que cada objeto venga separado.  \nEstilo: mundo roto, óxido, polvo, luz con bruma, tonos ámbar y cian frío. Referencias de ambiente: Death Stranding, Fallout, Blade Runner y Mad Max.  \nLo que pido: arte hecho a mano, sin IA generativa (me gustaría ver bocetos o proceso de alguna pieza), archivos con capas (PSD o similar) y cesión de los derechos de uso comercial para el juego. Personajes y mundo originales.  \nPago: acepto presupuestos. Pasame cuánto cobrarías por cada pieza y en cuánto tiempo. Pago por PayPal, por etapas (boceto, color y final).  \nLa imagen adjunta del Centro de Control es un marcador generado con IA, solo para mostrar la disposición de los objetos. Quiero reemplazarla por arte real hecho a mano. Las placas con texto (Reactor Lumen, Personal, etc.) van vacías: el texto lo pongo yo aparte, en vector.  \nSi te interesa, mandame tu portfolio y tu precio por mensaje privado. Más adelante te cuento más del mundo y de la historia. Gracias!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yffgl3/paid_busco_artista_para_escenas_de_un_rpg_móvil/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-07T21:40:28Z"
+  },
+  {
     "post_id": "1yff7fo",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$200-400,",
     "created_at": "2026-12-03T17:16:01Z"
-  },
-  {
-    "post_id": "1ybznxb",
-    "platform": "Reddit",
-    "source": "r/BookCovers",
-    "author": "u/CarelessAd3809",
-    "title": "[Hiring] Book cover artist for litRPG series. Budget -$200-$400, each.",
-    "content": "[Hiring] Book cover artist for litRPG series. Budget -$200-$400, each.\n\nI would be commission a book cover early Jan for a litRPG series. \n\nThe series had 3 books ready for release (undergoing editing now), although I would prefer working with the same artist for all 3 to keep the art consistent. I would not be commission all three till I see how the first turns out. So think of this as book 1 + 2 more books if we work well together.\n\nThe book had 3 MCs, so please take that into account. The book is a litRPG + ancient history/archaeology hybrid which had DnD elements. Think litRPG + Da vinci code or Indiana Jones. Due to this the the standard style of litRPG covers (one MC facing a threat) might not work here, so please keep that in mind. \n\nPreference would be given to those who are willing to brainstorm rough concepts and/or willing to furnish more than 1 rough concept that I can choose from.\n\nLastly, I would prefer an illustrative style though i'm not completely closed to other styles, if you have a great idea. Please check common litRPG styles online/amazon before DMing.",
-    "url": "https://reddit.com/r/BookCovers/comments/1ybznxb/hiring_book_cover_artist_for_litrpg_series_budget/",
-    "quality": "High Quality",
-    "budget": "$200-400,",
-    "created_at": "2026-12-03T17:18:52Z"
   }
 ]
