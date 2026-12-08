@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yfxrqu",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/-TheWander3r",
+    "title": "[Paid] Animator / modeller for mechanical animation of Solar Sail unfurling",
+    "content": "[Paid] Animator / modeller for mechanical animation of Solar Sail unfurling\n\nI am looking for a modeller and animator with experience in mechanical style animations. We already have a high-poly model version of a \"Solar Sail\" model (imagine like a giant sail but for a spaceship) and we need a game-ready version of it and the animations to go with it. This is for the game /r/SineFine we are currently working on.\n\nThe solar sail has been modelled in its \"unfurled\" state. We need the following animations, corresponding to three plus one \"states\": completely collapsed, expanded but sails not unfurled, expanded with sails unfurled. \n\nMore details on the animations:\n\n* From collapsed to expanded: we think it could work like an umbrella mechanism, where all the \"spokes\" of the sail are collapsed together along the structure of the spaceship so to occupy as little space as possible. These spokes are curved which makes it a bit more complex to use the same literal umbrella animation. If necessary, the mesh itself of the model can be modified. Ie the spokes/cables holding the sail can be made to look telescopic or bend.\n\n* From expanded to unfurled. Imagine a bike wheel with all the spokes. From this point the actual sail sections can be unfurled. We imagine each spoke to have its own individual sail-segment.\n\n* From expanded to \"braking\". The sail is composed of two parts, an outer ring and a central circle. The central circle can move forward or backward and the individual section of outer ring should angle slightly towards it (to simulate \"braking\"). Also possible to make the whole ring slightly bend, ie it should appear slightly concave.\n\nWhat we expect:\n\n* the finished \"mid\"-poly model.\n* the above animations.\n* the textures to go along with it, in the Unity HDRP workflow.\n* a \"tint\" or colour map to allow players to customise the colour of the various parts. The diffuse/albedo texture will need to use neutral colours and the tint map uses the four channels to form groups of polygons that correspond to the different materials (e.g. metals, sails, accents) so that user can customise them.\n\nIf you think you can do it, contact me here or at vindemiatrixcollective@gmail.com with your portfolio and a quote. Evidence of experience with mechanical or hard surface animation is required. \n\nMore info about the game is at https://vindemiatrixcollective.com\n\nThank you for reading so far.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yfxrqu/paid_animator_modeller_for_mechanical_animation/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-08T13:50:22Z"
+  },
+  {
     "post_id": "1yfxncn",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$100",
     "created_at": "2026-12-04T00:54:57Z"
-  },
-  {
-    "post_id": "1yc9xui",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/Proud_Income_2607",
-    "title": "[HIRING] USD20 per design (12-14 cards total) for a Singaporean student TCG",
-    "content": "[HIRING] USD20 per design (12-14 cards total) for a Singaporean student TCG\n\nWe’re a student project that recently got a micro-grant that allows us to pay for external artists. We have a card game about inanimate objects coming to life and taking over nature that we need about 12-14 illustrations for.\n\nFor a bit more context, we’ve been running for about a year now and we’re trying to finalise the first series of our cards using our pre-existing art-style/vibe. We’re more than down to communicate about any character designs or ideas you may have as well!\n\nFor this role, we need an artist that can commit to all 12-14 designs over the course of the next few months.\n\nWe’ll be breaking up designs into the sketching phase for approval and amendments followed by an illustration phase, and a final revisions phase based on our teams feedback. If this sounds good pis send a comment!\n\nAdditionally before we can accept anyone for the role we need to do a trial illustration to see how closely your art can mimic our current brand image (doesn't have to be 1:1 but it should look like these characters are in the same world), and if that goes well we can set up a contract for the next 12-14 designs 🙏🙏\n\n(btw payment would probably have to be by revolut or paynow)",
-    "url": "https://reddit.com/r/artcommissions/comments/1yc9xui/hiring_usd20_per_design_1214_cards_total_for_a/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-04T00:19:10Z"
   }
 ]
