@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yhrirx",
+    "platform": "Reddit",
+    "source": "r/artistforhire",
+    "author": "u/UA1853",
+    "title": "HIRING - Looking for portrait sketch with background scenes",
+    "content": "HIRING - Looking for portrait sketch with background scenes\n\nWe are looking to hire a freelance artist for a sketch of a portrait with iconic St. Louis buildings in the background. Budget up to $250.",
+    "url": "https://reddit.com/r/artistforhire/comments/1yhrirx/hiring_looking_for_portrait_sketch_with/",
+    "quality": "High Quality",
+    "budget": "$250",
+    "created_at": "2026-12-10T19:38:37Z"
+  },
+  {
     "post_id": "1yhrg72",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-06T10:48:04Z"
-  },
-  {
-    "post_id": "1ye7212",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/ryancosans",
-    "title": "[PAID] 2D Artist / Animator – character, world and animation for a 2D platformer (Godot)",
-    "content": "[PAID] 2D Artist / Animator – character, world and animation for a 2D platformer (Godot)\n\nWe're looking to hire a 2D artist and animator for a platformer. The gameplay is currently under development and the art is very much a placeholder. We want one person to set the game's visual style and produce the art.\n\nYou can check out a little more about it here: [https://planegames.studio/games](https://planegames.studio/games)\n\n  \nWhat will it entail: \n\n**Character design for M3**, the main character. M3 shape-shifts between three forms: a rolling **circle**, a hopping **rectangle** and a flattened, oozing **flat** form as well as some other shapes currently under development. All three should read as the same character. He's kinda cute so we want to keep that theme.\n\n  \n**World design:** tilesets, backgrounds and props for connected levels, including sloped and curved ground. We have a rough outline for a story and are happy to share more when we get in to the work.\n\n**Animation:** M3's movement in each form (rolling, hopping, squashing and stretching, oozing), the transitions between forms, and animated parts of the world.\n\n**Cutscene and UI art:** a short intro, shape-unlock moments and HUD elements.\n\n  \nWhat we're looking for:\n\n* Have a portfolio that shows character or world design **and** 2D animation\n* Can give simple shapes a lot of personality through expressive squash and stretch\n* Communicate well and are happy with async feedback\n\nAll pay is negotiable of course depending on experience and how hyped we are to have you with us on this project.\n\nInitially we were thinking something along the lines of:\n\n* **Pay:** $20–40/hr or a fixed price per milestone, depending on experience\n* **First milestone:** M3 design in 3 forms, 6 core animations, 3 form transitions and one world tileset. The budget for this milestone is about $1,300. More work may follow.\n* **Paid test:** $75 for a single rolling animation of M3 before the milestone starts\n\n  \n**To apply**, DM or email [ryanmcosans@gmail.com](mailto:ryanmcosans@gmail.com) with your portfolio (including animation), your rate and your availability.",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ye7212/paid_2d_artist_animator_character_world_and/",
-    "quality": "High Quality",
-    "budget": "$20-40",
-    "created_at": "2026-12-06T10:30:11Z"
   }
 ]
