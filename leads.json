@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yidn6z",
+    "platform": "Reddit",
+    "source": "r/HungryArtists",
+    "author": "u/Bibbler1",
+    "title": "[Hiring] NSFW artist willing to draw ANY fetish, for an initial piece and then patronage $50-200",
+    "content": "[Hiring] NSFW artist willing to draw ANY fetish, for an initial piece and then patronage $50-200\n\nHello! \n\nI’m looking for an artist who is willing to draw ANY fetish given to them. I am hiring for an initial test drawing, and then looking to commission them regularly as a patron. Budget for first image listed as $50-200 but will depend on style and discussion with artist. \n\nI have several artists I regularly commission, and looking for one more who is willing to draw ANY fetish given to them. They can be provided as references if necessary. \n\nPrefer semi-realism or unique styles, but willing to accept cartoony. Not as big a fan of anime style. \n\nPlease comment with your portfolio, do not message me unless we have already messaged before on Reddit or discord. \n\nThank you! Look forward to seeing your amazing work!",
+    "url": "https://reddit.com/r/HungryArtists/comments/1yidn6z/hiring_nsfw_artist_willing_to_draw_any_fetish_for/",
+    "quality": "High Quality",
+    "budget": "$50-200",
+    "created_at": "2026-12-11T15:03:08Z"
+  },
+  {
     "post_id": "1yideex",
     "platform": "Reddit",
     "source": "r/artistforhire",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$30",
     "created_at": "2026-12-06T22:33:59Z"
-  },
-  {
-    "post_id": "1yemnu3",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/RHX_Thain",
-    "title": "[PAID] Default Unity3D Lighting System Overhaul, Visual FX, Sound FX, Etc",
-    "content": "[PAID] Default Unity3D Lighting System Overhaul, Visual FX, Sound FX, Etc\n\n Seeking a Technical Artist or VFX Artist who is interested in helping solve some complex lighting, shader, and destruction effect problems. The lighting woes are documented in the post above!\n\nWe also need:\n\n- 3D Wall &amp; 3D Object destruction effects (shattering metal, dirt crumble, dust motes, debris, etc)\n- Explosions! Of all kinds. Ideally one shader that can scale to various sizes without losing resolution or performance. More abstract and \"hand-rendred looking\" than realistic flames &amp; smoke.\n- Impacts and blood splatters. We have placeholders but could be improved.\n- New shader effects for destruction stages on 2D sprites that are on 3D meshes with projected UVs; a way to shatter the sprite and produce non-rotating, camera facing chunks would help here.\n- Various miscellaneous environmental &amp; interaction effects; fireflies, dust, fog, etc\n- Weather particles and snow / sand accumulation on meshes &amp; terrain\n- Improved water interaction\n- High performance fire effects for massive wildfires in complex scenes\n- Better batching and other operations for particles and effects\n- Improved UI shaders for various UI elements (flow-graphs for supply chains, aim dots, etc.\n\n\n\n\\----\n\nIn addition:\n\nWe also need sound effects &amp; Foley for all of the above, which is an additional job, unless the VFX &amp; Tech Artist also happens to cross class to a high level, lol.\n\n\\----\n\nWe could also use another generalist coder willing to tackle our 3D character animation controller. We have a lot of 3D creatures and no one has time to implement them to the degree of polish we expect without taking time off of more pressing concerns. So an additional programmer with animation state experience would be appreciated. This job would lead to others.\n\n\\----\n\nThe game is very advanced at this point, and coming up on having all the features we need to get started on these effects.\n\nAbsolutely NO AI art. Labor savings using local models to automate tedium and the unavoidable google is kept to a minimum.\n\nPay is 24-30$/hr depending on experience, availability, and timeliness, increasing with time spent with the company. Starting in January 2027.\n\nSubmit through the portal here: [https://radianhelix.com/careers](https://radianhelix.com/careers)\n\n**Discussion here on reddit threads only, all PMs will be ignored &amp; deleted due to mass spam these kinds of posts generate. No Discord messaging attempts either. This first test of following instructions should be considered part of the vetting process.**",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yemnu3/paid_default_unity3d_lighting_system_overhaul/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-06T22:30:42Z"
   }
 ]
