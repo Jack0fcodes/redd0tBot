@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yj7anl",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Zaros0",
+    "title": "[Hiring] 3D Creature Modeler for Sci-Fi Horror Game | Multiple Creature Models | Long-Term Opportunity",
+    "content": "[Hiring] 3D Creature Modeler for Sci-Fi Horror Game | Multiple Creature Models | Long-Term Opportunity\n\nI'm currently solo developing an indie multiplayer sci-fi horror game in Unity and am looking for an experienced 3D creature artist to work with me on a series of custom alien character models.\n\nThe project features an alien evolution system with approximately 15–16 unique creature designs, ranging from relatively simple humanoid creatures to a few complex designs. I've attached two AI generated mockups of designs not from my game for a general reference here. The majority of the designs are much simpler, but a few are on the more complex side of things.\n\nThe overall art direction is organic sci-fi horror, with an emphasis on unsettling creature design, biological mutations, skeletal structures, chitin, and organic tissue. Because the concept art is made with AI, you will encounter inconsistencies with concept angles. I need someone who can work with the concept idea and turn it into an actual model.\n\n**Scope of Work**\n\n* High-poly creature sculpting based on provided concept artwork.\n* Game-ready low-poly retopology.\n* Clean UV layouts.\n* Detailed PBR texturing.\n* Optimized meshes suitable for a multiplayer Unity game.\n* Proper topology to accommodate rigging, animation, and organic deformation.\n* Ability to model both humanoid and non-humanoid creatures, including asymmetrical and multi-legged anatomy.\n\n**Technical Requirements**\n\n* Unity-compatible FBX export.\n* Original editable source files (Blender, Maya, ZBrush, etc.).\n* PBR texture maps, including base color, normal, roughness, metallic and ambient occlusion where applicable.\n* Preferably 4K source textures, with optimization for in-game use.\n* Approximate triangle budgets of 20k–40k for standard creatures and up to 60k for more complex creatures. These are negotiable depending on the design.\n* Clean, animation-friendly topology.\n\nRigging and animation experience is a bonus but is not required. I have an animation specialist who I am happy with for the animation side of things.\n\n**Working Arrangement**\n\nI am initially looking to hire 1-3 people for a testing phase to evaluate your artistic quality, communication, turnaround time, and technical capability.   \n  \nThis testing phase will be in steps, starting with a Initial 3D blockout. \n\nConcept artwork will be provided privately. I value an artist who can accurately translate concept artwork into 3D while communicating any anatomical or technical concerns early in the process. I'm happy to work with you and answer design questions to help get these creatures looking as close to the concepts as possible.\n\nI'm really looking for someone reliable who is interested in an ongoing working relationship since there are so many monsters to make.\n\n**Budget**\n\nPaid, per-model commissions. Pricing will depend on creature complexity, experience, and included deliverables. Please provide your estimated rates for both simpler humanoid creatures and more complex multi-limbed creatures.\n\n**How to Apply**\n\n**If you do not include the below information in your DM I will** ***not*** **respond.**\n\nPlease send me a DM with the following: \n\n* Your portfolio or ArtStation. \n* Examples of previous creature or monster models.\n* Examples of game-ready topology or wireframes, if available.\n* Estimated pricing for creatures of both complexity levels shown.\n* Estimated turnaround time per model.\n* Software you work with.\n* Whether you also offer rigging or animation services.\n* Price you will charge for the testing phase consisting of a 3D blockout. \n\nPrevious experience with organic horror creatures and non-humanoid anatomy is strongly preferred.\n\nAll commissioned assets must be original work with full commercial usage and ownership rights transferred upon final payment.\n\nThanks!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yj7anl/hiring_3d_creature_modeler_for_scifi_horror_game/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-12T16:12:03Z"
+  },
+  {
     "post_id": "1yj4krr",
     "platform": "Reddit",
     "source": "r/artcommissions",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-07T21:40:28Z"
-  },
-  {
-    "post_id": "1yff7fo",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Kathrrryn",
-    "title": "[Hiring] Looking for an illustrator for a weird/macabre short story anthology!",
-    "content": "[Hiring] Looking for an illustrator for a weird/macabre short story anthology!\n\nI’m an independent author currently working on my next book, The Inconvenience of Being Murdered. It’s a collection of 27 unconventional murder mysteries with a lot of surrealism, horror, dark humor and some pretty bizarre concepts.  \nI’ve always loved the illustrations in Scary Stories to Tell in the Dark, as well as the work of Edward Gorey, Shel Silverstein and Dirk Zimmer. \n\nI’m looking for something unsettling, strange and a little whimsical, but not necessarily cute. I’m particularly drawn to scratchy, imperfect, black-and-white drawings, possibly with some pops of color, but I’m open to other styles!\n\nIdeally, I’d love to find a smaller independent artist who might be interested in working with me throughout the development of the book. I’m estimating around 35-45 illustrations, but a lot of them would be smaller drawings of individual objects rather than full-page illustrations.\n\nI’m self-publishing and funding everything myself, so unfortunately I don’t have a massive budget. I’m hoping to spend somewhere around $30-75 USD per illustration depending on the size and complexity, but I’m open to discussing rates! I’d ideally like to commission the illustrations gradually as I write the stories rather than all at once.\n\nI’m also open to working with multiple artists if anyone is interested in contributing but doesn’t want to commit to the entire book!  \nPlease feel free to share your artwork and rates if this sounds like something you’d enjoy. I’m exclusively looking for human-made artwork, no AI please!\n\nThanks! :)",
-    "url": "https://reddit.com/r/HungryArtists/comments/1yff7fo/hiring_looking_for_an_illustrator_for_a/",
-    "quality": "High Quality",
-    "budget": "$30-75",
-    "created_at": "2026-12-07T21:29:32Z"
   }
 ]
