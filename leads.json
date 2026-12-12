@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yjh6kl",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/ButterBall3000",
+    "title": "[PAID] 3D game animator for two-player football (soccer) tackles and fouls – paid test, then fixed price per clip",
+    "content": "[PAID] 3D game animator for two-player football (soccer) tackles and fouls – paid test, then fixed price per clip\n\nI'm making a PC game where you play a football (soccer) referee and judge fouls as the match plays out. The fouls have to look real, so I need an animator who's great at weight, balance and two bodies in contact.\n\nThe work: 25–30 short clips (2–4 s) of two players colliding: fair and unfair slide tackles, late tackles, shoulder charges, pushes, shirt pulls, holding, tangled legs, and the falls after. Each foul has to read clearly as careless, reckless or excessive force.\n\nWhat I provide: the character rig (FBX/GLB), AI-generated motion for each player on their own as a starting point, a description per clip, and feedback from an ex-referee.\n\nWhat you do: join the two players at the moment of contact, fix hands and feet, and make the falls land with real weight. Cascadeur, Blender or Maya are fine.\n\nDeliverables: both players in one file on my skeleton, 30 fps, root motion, FBX or glTF, plus source files.\n\nPay: paid test clip of $100–150, then fixed price per clip in batches of 5–10, roughly $100–250 per clip. Paid through Upwork escrow. Full rights transfer on payment; you can show the clips in your portfolio after release, plus a credit in the game.\n\nTo apply, DM me:  \n1. Your reel (point to fights, sports or contact work)  \n2. Your rate and weekly availability  \n3. Your tools, and whether you have commercial licences  \n4. How you'd make a reckless slide tackle look different from a careless one\n\nNo unpaid tests. Remote, any time zone.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yjh6kl/paid_3d_game_animator_for_twoplayer_football/",
+    "quality": "High Quality",
+    "budget": "$100-150,",
+    "created_at": "2026-12-12T23:53:46Z"
+  },
+  {
     "post_id": "1yjgzah",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-08T10:26:12Z"
-  },
-  {
-    "post_id": "1yfs3l6",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Historical_Air9643",
-    "title": "[Hiring] Looking to commission NSFW artwork in realistic style, $100+",
-    "content": "[Hiring] Looking to commission NSFW artwork in realistic style, $100+\n\nHey - looking to commission NSFW artwork, my budget starts at $100 but can change depending on quality. I’m looking for a realistic style (as realistic as possible) and someone with an open mind who enjoys what they do!",
-    "url": "https://reddit.com/r/HungryArtists/comments/1yfs3l6/hiring_looking_to_commission_nsfw_artwork_in/",
-    "quality": "High Quality",
-    "budget": "$100",
-    "created_at": "2026-12-08T08:15:43Z"
   }
 ]
