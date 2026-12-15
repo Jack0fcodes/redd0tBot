@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1ylq4k4",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Elegant_Order3840",
+    "title": "[PAID] Looking for Pixel Artists who can make Franuka-Style Sprite Sheets  based on existing sheets / templates",
+    "content": "[PAID] Looking for Pixel Artists who can make Franuka-Style Sprite Sheets  based on existing sheets / templates\n\nHi,\n\nI'm Thomas and I'm working on a fantasy RPG in an MMO setting, inspired by old school Korean RPGs like Ragnarok Online and Maple Story.\n\nI'm looking for a pixel artist who can match the style of Franuka's Fantasy RPG Heroes pack (https://franuka.itch.io/fantasy-rpg-heroes-pack). The heroes from the pack are already in the game, so a new character has to sit right next to them without standing out.\n\nThe first character is a plain beginner adventurer, the class every player starts as. If it works out, more classes will follow.\n\n**What I need**  \n\\- 48x48 frames (though real size is more like 16x24), top-down, 4 directions (down, right, left, up)  \n\\- The same layout as the sheets in the pack, so they drop straight in\n\n|Animation|Frames per direction|\n|:-|:-|\n|Idle|4|\n|Walk|4|\n|Melee attack|4|\n|Hit|2|\n|Death|8|\n|Jump|1|\n|Item get (a pose)|1|\n|Cast (a pose)|1|\n\nThat's 25 frames per direction (horizontal can be mirrored), 75 in total.\n\nFranuka's RPG Character Base (https://franuka.itch.io/rpg-character-base) has bodies, hair and clothes for idle and walk, so those two can start from the base. The other animations would be new, but the heroes pack shows each of them for 5 characters as reference.\n\n**Budget:**  \nThis is a private project and my budget is low. I'm looking for quotes for the full set above. I'd like to start with a paid sample frame, then a single animation if the style and communication work, and the rest after that.\n\nThere's no deadline, so I'm not in a rush.\n\n**Payment:**  \n\\- Bank transfer (within the EU)  \n\\- PayPal  \n\\- Wise\n\nPlease send your portfolio and a quote. Looking forward to working with you!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ylq4k4/paid_looking_for_pixel_artists_who_can_make/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-15T20:14:34Z"
+  },
+  {
     "post_id": "1ylp0sg",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-10T22:35:32Z"
-  },
-  {
-    "post_id": "1yhv6kq",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Lazy-Candidate3593",
-    "title": "[Hiring] ($400–$600) Western Comic Artist for Gritty Superhero Comic — Cover, Character Sheet &amp; 3–4 Full-Color Pages (No Anime/Manga)",
-    "content": "[Hiring] ($400–$600) Western Comic Artist for Gritty Superhero Comic — Cover, Character Sheet &amp; 3–4 Full-Color Pages (No Anime/Manga)\n\nLooking for a gritty, high-impact **Western superhero comic artist** (think classic/modern American comics, heavy linework, muscular anatomy — **no anime or manga styles**) to illustrate Phase 1 of my original series, **MEGA ICE**.\n\n**The Vibe &amp; Story:** Set in a brutal, isolated Arctic kingdom ruled by a tyrannical Ice King, **MEGA ICE** follows a massive, muscular outlaw prince who uncovers a dark conspiracy, suffers a bloody betrayal, and becomes a hunted, black-eyed outlaw. High stakes, heavy action, and dark drama.\n\n**Deliverables &amp; Budget ($400–$600 total):**\n\n* 1 Full-Color Cover Art (Issue #1)\n* 1 Character Reference/Turnaround Sheet\n* 3–4 Full-Color Sequential Pages\n\n**How to Apply:** Please comment below with a link to your **sequential comic portfolio** (must show multi-panel comic pages, not just pin-ups) and your estimated turnaround time.",
-    "url": "https://reddit.com/r/HungryArtists/comments/1yhv6kq/hiring_400600_western_comic_artist_for_gritty/",
-    "quality": "High Quality",
-    "budget": "$400-600",
-    "created_at": "2026-12-10T22:16:32Z"
   }
 ]
