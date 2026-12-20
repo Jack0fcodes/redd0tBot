@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yp8sqk",
+    "platform": "Reddit",
+    "source": "r/BookCovers",
+    "author": "u/Dogsteeves",
+    "title": "Can we make specifying currency a mandatory rule?",
+    "content": "Can we make specifying currency a mandatory rule?\n\nWhy should anyone outside the United States have to specify their currency when posting a budget, while people from the United States don't?\n\nFor example, if I made a post looking for someone to design my book cover and simply said my budget was 100$, to me, that's 100 Canadian dollars. I don't think I should have to put CAD next to it when I see so many people from the United States not putting USD next to theirs. So why should I have to?\n\nThen, imagine someone accepts the job, assuming I meant 100 USD. When it comes time to pay them, they're only going to receive approximately 69 USD, and they might get mad at me, even though I never stated that my budget was in USD.\n\nFor the sake of equality, I'd like to ask the mods to introduce a new rule requiring everyone to specify their currency when posting a budget or price, regardless of which country they're from.\n\nThis is an international community. No country's currency should be treated as the default, and everyone should be held to the same standard.\n\n\nfor example\nWe could have an automated posting requirement:\nIf a post uses the Hiring, Buying, or Selling flair and contains a dollar amount, it must include a currency code.\nIf the currency is missing, the user receives a message asking them to correct it before posting.\n\nFor example:\n\n❌ Budget: 100$\n\n✅ Budget: 100 CAD\n\n✅ Budget: 100 USD\n\n✅ Budget: 100 AUD\n\n✅ Budget: 100 NZD",
+    "url": "https://reddit.com/r/BookCovers/comments/1yp8sqk/can_we_make_specifying_currency_a_mandatory_rule/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-20T07:08:35Z"
+  },
+  {
     "post_id": "1yp7prh",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$30",
     "created_at": "2026-12-14T12:37:45Z"
-  },
-  {
-    "post_id": "1ykle6g",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/doleysholey",
-    "title": "[PAID] Licensing source of shipped or cancelled Unreal/Unity games to AI labs",
-    "content": "[PAID] Licensing source of shipped or cancelled Unreal/Unity games to AI labs\n\n**For studios with a shipped or cancelled project**\n\nAI labs license game source plus its version history for training. It's non-exclusive: you keep the IP and can still ship, sell or reboot the game.\n\n**What fits**\n\n* Unreal or Unity project that still builds\n* Team of 5+, ideally a few years of history (Perforce or git)\n* Art and assets help, audio is optional\n\nDM me with the engine, rough size and years of history.",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ykle6g/paid_licensing_source_of_shipped_or_cancelled/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-14T12:07:39Z"
   }
 ]
