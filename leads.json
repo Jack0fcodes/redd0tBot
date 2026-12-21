@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1ypxfcw",
+    "platform": "Reddit",
+    "source": "r/artistforhire",
+    "author": "u/Eidomancer",
+    "title": "[Hiring] 3D Sculptor to do repairs / minor tweaks for SLA printing",
+    "content": "[Hiring] 3D Sculptor to do repairs / minor tweaks for SLA printing\n\nAs the title says, I have a group of 3D files that have been ripped from various digital sources. However these are not \"designed\" to be run on a 3D printer, they were not really intended for the physical world. Therefor they have errors, non-manifold issues and - more critically - internal gaps that cannot exist in a printed product.\n\nYes, I know there are many AI tools that will auto-fix them for me . . . except they can't. The machine cannot comprehend what is a valid physical shape and what is a digital one. A **human** knows that you cannot print an internal gap or an antenna that is only 0.0001mm thick. But the AI can never comprehend this, it has no **actual** intelligence. Also, frankly, I would much rather a human do the work.\n\nI'm not asking for anything extremely fancy or a large commitment of time. I would expect even a learning sculptor to be able to fix most of these in a couple hours. I'm willing to offer $100-150 blindly but open to discuss if necessary.\n\nHappy to answer any questions, just send me a DM! Plus for those who understand how SLA printing works and if you like giant robots.",
+    "url": "https://reddit.com/r/artistforhire/comments/1ypxfcw/hiring_3d_sculptor_to_do_repairs_minor_tweaks_for/",
+    "quality": "High Quality",
+    "budget": "$100-150",
+    "created_at": "2026-12-21T04:05:11Z"
+  },
+  {
     "post_id": "1ypx9ok",
     "platform": "Reddit",
     "source": "r/ComicBookCollabs",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$150-300",
     "created_at": "2026-12-15T12:42:54Z"
-  },
-  {
-    "post_id": "1ylf27b",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/Easy_Bus_5440",
-    "title": "[PAID] Looking for a Pixel Artist for My Indie Game",
-    "content": "[PAID] Looking for a Pixel Artist for My Indie Game\n\nI'm looking for a pixel artist to create item and card icons for a card game I'm developing for Steam.\n\nThis won't be a continuous position. I'm planning to commission batches of around 50–100 icons every two months or so, similar to the examples shown in the attached images. I'd prefer to work with the same artist throughout development.\n\nIf you're interested, please DM me with your portfolio and rates.",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ylf27b/paid_looking_for_a_pixel_artist_for_my_indie_game/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-15T12:24:14Z"
   }
 ]
