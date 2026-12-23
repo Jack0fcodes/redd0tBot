@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yrter8",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/dimitaracev",
+    "title": "[PAID] Pixel Artist for a roguelite deckbuilder indie game",
+    "content": "[PAID] Pixel Artist for a roguelite deckbuilder indie game\n\nHey all,\n\nI’m making a roguelite deckbuilder set inside a glasshouse. You play cards to grow and mutate plants toward an ultimate specimen, while scraping together a seasonal tithe to keep the place running.\n\nI need a pixel artist to handle the look across the board—the glasshouse, mutating plants, cards, and UI. Vibe-wise, I’m picturing the moody botanical atmosphere of Strange Horticulture, translated into crisp pixel art like Graveyard Keeper, with Balatro’s clean card readability.\n\nSpecs &amp; first step:\n\n* Target canvas is 480x270, with individual sprites (plants, card art/icons) at 32x32.\n* Since it’s a full game’s worth of art, I’d like to start with a small paid static mockup (no animations yet)—the glasshouse scene, 4–6 plants, a card frame with a few card arts, and basic UI placement—to make sure we click before committing to the rest.\n\nDM me here or reach out on Discord #blocksize with your portfolio.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yrter8/paid_pixel_artist_for_a_roguelite_deckbuilder/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-23T13:30:33Z"
+  },
+  {
     "post_id": "1yrruv4",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$40",
     "created_at": "2026-12-17T07:28:29Z"
-  },
-  {
-    "post_id": "1ymvda0",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Slight_Barber9464",
-    "title": "[Hiring] Andy Lily style double bust portrait (~150$)",
-    "content": "[Hiring] Andy Lily style double bust portrait (~150$)\n\nHi, please include your **portfolio link** and introduce yourself. Will respond with a **DM** if I'm **interested**.\n\nRequest: Gothic style with a hint of fantasy, mostly white/black/greys, two-person half-length portrait, simple background.\n\nhttps://preview.redd.it/qe72gn5v728i1.png?width=596&amp;format=png&amp;auto=webp&amp;s=d62bef6eef47eaa4fdd897ac116d9e6b9c3d0a2d",
-    "url": "https://reddit.com/r/HungryArtists/comments/1ymvda0/hiring_andy_lily_style_double_bust_portrait_150/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-17T05:57:46Z"
   }
 ]
