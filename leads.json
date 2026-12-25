@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1ytkiob",
+    "platform": "Reddit",
+    "source": "r/HungryArtists",
+    "author": "u/flopp-08",
+    "title": "[HIRING]: Animators + Background Artist for Animated YouTube Series (12-15 Episodes) Hi, I'm creating an original 2D animated series for YouTube and I'm buildi",
+    "content": "[HIRING]: Animators + Background Artist for Animated YouTube Series (12-15 Episodes) Hi, I'm creating an original 2D animated series for YouTube and I'm buildi\n\n$30 -80",
+    "url": "https://reddit.com/r/HungryArtists/comments/1ytkiob/hiring_animators_background_artist_for_animated/",
+    "quality": "High Quality",
+    "budget": "$30-80",
+    "created_at": "2026-12-25T21:41:42Z"
+  },
+  {
     "post_id": "1ytkdyn",
     "platform": "Reddit",
     "source": "r/ComicBookCollabs",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-19T19:42:10Z"
-  },
-  {
-    "post_id": "1yovhhk",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/GbabeDev",
-    "title": "[PAID] Looking for 2D pixel artist/animator for 2.5D Fantasy RPG",
-    "content": "[PAID] Looking for 2D pixel artist/animator for 2.5D Fantasy RPG\n\nHello!\n\nI'm making a 2.5D co-op RPG inspired by MapleStory. It's being made in Unreal Engine and combines stylized 3D environments (think Genshin Impact) with 2D pixel characters and enemies.\n\nI'm looking to commission a base player character, animations, and modular equipment sprites. Familiarity with MapleStory is a plus since it makes what I'm looking for so much easier to explain.\n\n**Art direction:**\n\n* Anime-inspired pixel art with semi-chibi proportions\n* Slightly taller than MapleStory characters\n* 3/4-facing character\n* Shading similar to MapleStory's\n* Roughly 48–64px character height, but open to recommendations\n\nI'll attach some screenshots of the game world to give you an idea of the environments the sprites will be used in.\n\n**Animations I'm looking to start with:**\n\n* Idle\n* Walk\n* Jump\n* Climb (rear-facing similar to MapleStory)\n* Hurt\n\nThese can be pretty simple animations (around 3–6 frames where appropriate). I'm open to recommendations though.\n\nAs for the modular equipment system, it's going to work similarly to MapleStory's. Each equipment piece needs to be on separate layers and aligned with the base character across all animation frames, allowing them to be independently equipped and removed in-game. Equipment artwork can be reused between frames wherever possible.\n\nFor the first set of equipment, I'm looking for a hat, shirt, pants, gloves, and shoes.\n\nI'd also like the layered source files so I can make adjustments and expand upon the equipment system as development progresses.\n\nIf you're interested, feel free to DM me your portfolio and rates! We can start with just the base character design to make sure it's what I'm looking for, then move on to animations and the first set of equipment. Someone I can work with long term would be great!",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yovhhk/paid_looking_for_2d_pixel_artistanimator_for_25d/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-19T19:21:18Z"
   }
 ]
