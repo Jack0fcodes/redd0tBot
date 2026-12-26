@@ -1,5 +1,29 @@
 [
   {
+    "post_id": "1ytzvuc",
+    "platform": "Reddit",
+    "source": "r/HungryArtists",
+    "author": "u/rapzaroficial",
+    "title": "[hiring] i have open comission / tengo comisiones abiertas! ✨$30 usd",
+    "content": "[hiring] i have open comission / tengo comisiones abiertas! ✨$30 usd",
+    "url": "https://reddit.com/r/HungryArtists/comments/1ytzvuc/hiring_i_have_open_comission_tengo_comisiones/",
+    "quality": "High Quality",
+    "budget": "$30",
+    "created_at": "2026-12-26T12:57:09Z"
+  },
+  {
+    "post_id": "1ytzvg0",
+    "platform": "Reddit",
+    "source": "r/HungryArtists",
+    "author": "u/OmelettOdds",
+    "title": "[Hiring] Looking for 3D model for game modding - stylized, no rigging ( Budget $300-$400)",
+    "content": "[Hiring] Looking for 3D model for game modding - stylized, no rigging ( Budget $300-$400)\n\nHi! I'm looking to commission an unrigged, animation-ready 3D character model in the stylized cel-shaded art style of Dead as Disco (matching protagonist Charlie Disco) \\[doesn't need to be exactly like it\\] for personal game mods (Dead as Disco / Left 4 Dead 2), please read everything to know what i need :-)\n\n*I can provide more references of my character and Charlie's 3D model when needed*\n\n**• Style:** Should resemble Dead as Disco style, stylized adult proportions, sharp angular clothing folds, chunky sculpted hair/fur tufts, and hand-painted clean, unlit base color textures with crisp dark ink crease lines and subtle ambient shading only—no heavy directional shadows, realistic skin pores, or PBR fabric micro-textures (the game's shader handles dramatic shadows and rim lighting dynamically)\n\n**• Tech Specs:** \\~175–180 cm height at origin (0,0,0) with applied transforms; 50k max triangles - a 30k under max triangles version too; symmetrical A-pose/T-pose with separated fingers and clean joint edge loops. (shoulders, elbows, wrists, knees, ankles) for extreme action poses\n\n**Face &amp; Eye Readiness:** Separate eyeball spheres behind the eyelids, circular edge loops around the eyes and lips, a simple interior mouth (cavity, teeth, tongue) behind closed lips, and slight facial clearance under the front bangs so my modder can rig eye/mouth movement later (no pre-made shape keys needed)\n\n**• Clothes &amp; Physics:** Flared pant legs, cuff straps, fur collar, and long hair locks modeled cleanly for cloth/jigglebone physics with resting clearance from the body \n\n(keep lower legs modeled underneath the open pant slits; delete hidden skin under fitted garments) (Can leave things like cuff straps, cross and fur collar rigid)\n\n**• Deliverables:** .fbx + .blend with clean UVs and packed .png/.tga textures, i might ask for more files if my modder needs them",
+    "url": "https://reddit.com/r/HungryArtists/comments/1ytzvg0/hiring_looking_for_3d_model_for_game_modding/",
+    "quality": "High Quality",
+    "budget": "$300-400",
+    "created_at": "2026-12-26T12:56:27Z"
+  },
+  {
     "post_id": "1ytzffp",
     "platform": "Reddit",
     "source": "r/HungryArtists",
@@ -2374,29 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-20T07:08:35Z"
-  },
-  {
-    "post_id": "1yp7prh",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Vespertine3000",
-    "title": "[HIRING] Personal Character Art",
-    "content": "[HIRING] Personal Character Art\n\n$200\n\nHi! I'm looking for an artist to depict a beloved character of mine who's been around for almost 10 years. I'd like a single, exceptional/iconic image of her clothed. I've never made a request like this before so I'll do my best to articulate what I'm seeking; feel free to ask any clarifying questions.\n\n\n\n* Thorough, unique, realistic detail\n* Full-body\n* Rich/vibrant use of color\n* Ability to convey motion and texture\n* Preferably, experience depicting subjects of color\n\n  \nA little bit about my girl: She is a singer/dancer, expresses herself best through motion and artistry. Her hair is definitive to her silhouette, a big, unruly mass of black curls with subtle nuances of red to brown in it, tighter curl pattern near her scalp with more variation as it goes to a little past her hips. Large bright chocolaty brown eyes with dark, full brows, lashes full enough to tangle, and she has distinct gold sunbursts around her pupils with hints of lighter and deeper gold in her iris. Her eyes are upturned at the outer corner. Golden-brown skin with a little bit of a satiny look to it, on the lighter side, more gold than brown--amber, in a word! She also has vitiligo on her face and other key points of her body.\n\n  \nShe has primarily been my roleplay character, so I have multiple descriptions of her that I would like to share with any of the artists I click with, but I figured sharing them here would be a bit of overkill.\n\n  \nThanks so much for reading! If you got here from the top, please put a ❤️‍🔥 in your post. =)",
-    "url": "https://reddit.com/r/HungryArtists/comments/1yp7prh/hiring_personal_character_art/",
-    "quality": "High Quality",
-    "budget": "$200",
-    "created_at": "2026-12-20T06:00:51Z"
-  },
-  {
-    "post_id": "1yp7olg",
-    "platform": "Reddit",
-    "source": "r/Artistsforhire",
-    "author": "u/loomize2_2",
-    "title": "[hiring]looking to commission a carton artist!",
-    "content": "[hiring]looking to commission a carton artist!\n\nI absolutely adore chunky cartoon styles and while I did look around the artist either was out of my price range or was closed ! If anyone has a similar style to cartoons like powerpuff girls , clone high , symbonic titan ( not these SPECIFICLY but just as an example) Think of thicker lines , exaggerated shapes and fun colors ! :)\n\nLooking to get a profile picture for my insta !",
-    "url": "https://reddit.com/r/Artistsforhire/comments/1yp7olg/hiringlooking_to_commission_a_carton_artist/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-20T05:59:12Z"
   }
 ]
