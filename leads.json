@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yv197d",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Virtual_Machine_9494",
+    "title": "[PAID] Looking for SFX designer for juicy incremental Bingo roguelike (3/4 sound effect )",
+    "content": "[PAID] Looking for SFX designer for juicy incremental Bingo roguelike (3/4 sound effect )\n\nHey everyone!\n\n\n\nI'm finishing up Call It A Bingo!, an incremental roguelike deck-builder with a cozy pixel-art / tabletop vibe, inspired by CloverPit and Scritchy Scratchy. The game is about 80% done and plays great, and now I need to upgrade the placeholder audio with cohesive, satisfying sound effects.\n\n\n\nI'm looking for a sound designer experienced with casual/arcade UI, tactile foley, and juicy reward SFX (not music or orchestral/cinematic trailers).\n\n\n\n \\##### Scope (starting with 3–4 core SFX) #####\n\n\\- Bingo Jingle (1–2s): Exciting, congratulatory jingle that teases an incoming payout when a row/column is completed.\n\n\\- Bingo Sequence (2 short SFX): 1 money pop-up sound + 1 bonus effect pop-up sound. These are the highlight of the game—they need to sound super gratifying when played rapidly back-to-back while pitching up (similar to CloverPit).\n\n\\- Stamp SFX (optional, let me know your rate) :Short, juicy ticket-stamp sound with 3–5 subtle variations. It plays very frequently and can overlap/automate later in the game, so it must stay pleasant and never get grating.\n\n\n\n(If we're a great fit, I may have a few more SFX to add down the line.)\n\n\n\n\\##### Budget &amp; Deliverables #####\n\n\\- Budget: Around $40–$80 for the core sounds (flexible depending on experience and whether we include the stamp variations).\n\n\\- Format: \\`.wav\\` files (44.1 or 48 kHz), zero leading silence, full commercial license included.\n\n\\- Revisions: 1–2 quick rounds of feedback.\n\n\n\n\\##### How to apply #####\n\nPlease comment or DM with a short link to UI / casual / arcade / casino SFX you've made (please skip orchestral or horror/cinematic reels) and your rough rate. I'll share a short gameplay video and my brief doc with anyone who looks like a good fit!\n\n\n\nThanks!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yv197d/paid_looking_for_sfx_designer_for_juicy/",
+    "quality": "High Quality",
+    "budget": "$40-80",
+    "created_at": "2026-12-27T19:52:11Z"
+  },
+  {
     "post_id": "1yv126j",
     "platform": "Reddit",
     "source": "r/Artistsforhire",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-22T00:03:43Z"
-  },
-  {
-    "post_id": "1yqld5m",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/Ec2511",
-    "title": "[Hiring] Looking for an artist that can draw my gf and I. Budget $50-75",
-    "content": "[Hiring] Looking for an artist that can draw my gf and I. Budget $50-75\n\nHi! I'm looking for someone who can do a cozy / cottagecore drawing of my gf and I. Think like frog and toad or over the garden wall in terms of aesthetic. Was thinking like a shot of us sitting on a rock together in nature or similar type of cozy outdoorsy scene. \n\nHappy to add more detail if need be! :)",
-    "url": "https://reddit.com/r/artcommissions/comments/1yqld5m/hiring_looking_for_an_artist_that_can_draw_my_gf/",
-    "quality": "High Quality",
-    "budget": "$50-75",
-    "created_at": "2026-12-21T23:37:52Z"
   }
 ]
