@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yuipyi",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/checkpointnewspaper",
+    "title": "[PAID] Looking for a Gamebook Developer &amp; Playtester — Shufubunko Games ($200/month)",
+    "content": "[PAID] Looking for a Gamebook Developer &amp; Playtester — Shufubunko Games ($200/month)\n\nHello everyone!\n\nI'm the founder of Shufubunko Games, a new independent game studio focused entirely on analog gaming, specifically gamebooks, tabletop RPGs, and pencil-and-paper puzzle games.\n\nI'm currently looking to bring on one person to help me develop, write, and playtest games under two original systems that I've been developing.\n\n**Our Game Systems**\n\n* **OverPulse:** A tabletop RPG and adventure gamebook system designed for both solo and group play. The system allows for branching adventures, character progression, combat, exploration, quests, and multiple endings.\n* **Papercrawl:** A pencil-and-paper dungeon puzzle system where players navigate grid-based dungeons, fight monsters, manage their health, discover secret items, and solve carefully constructed puzzles. Each puzzle is intentionally designed with a solution rather than being randomly generated.\n\nShufubunko Games will produce full-length gamebooks, smaller adventure books, puzzle collections, and zines, with plans to sell physical and digital products through our own storefront.\n\n**What I'm Looking For**\n\nI'm looking for someone who genuinely enjoys tabletop games, gamebooks, puzzle design, or creative writing. You don't need to have professional game development experience, but you should enjoy designing games and be willing to learn new systems.\n\nResponsibilities may include:\n\n* Designing dungeons, puzzles, and encounters.\n* Writing adventures and branching passages.\n* Playtesting and balancing game mechanics.\n* Identifying exploits, errors, and unintended solutions.\n* Helping develop content for books and zines.\n* Providing constructive feedback on our systems.\n\nI will personally onboard you and teach you how both OverPulse and Papercrawl work, as well as how to use our internal development software.\n\n**Compensation**\n\nAs this is a self-funded startup, my current budget is $200 per month for one person, covering up to eight hours of work at $25/hour, including required onboarding.\n\nI intend to increase compensation once the studio becomes profitable and can sustainably support a larger development budget. This is a paid position from the beginning, not a revenue-share-only opportunity.\n\n**Transparency Regarding AI**\n\nOur internal software, Gamebook Studio, which is used to construct, organize, and format our books, was developed with the assistance of AI coding tools.\n\nHowever, Shufubunko Games is committed to human-created games. All published stories, puzzles, encounters, and adventures must be designed and written by human creators. AI-generated game content will not be accepted, and all submitted work will be reviewed before publication.\n\n**How to Apply**\n\nIf you're interested, please send me a DM with a little information about yourself, your experience or interests in game design, and any relevant examples of your work if you have them.\n\nI'm including screenshots of my current development work so you can get a better idea of what we're building.\n\nI'm hoping to find someone who enjoys analog gaming as much as I do and would like to help build a small independent studio from the ground up.\n\nThank you for reading!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yuipyi/paid_looking_for_a_gamebook_developer_playtester/",
+    "quality": "High Quality",
+    "budget": "$200",
+    "created_at": "2026-12-27T03:53:18Z"
+  },
+  {
     "post_id": "1yuih9f",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$100",
     "created_at": "2026-12-21T04:41:46Z"
-  },
-  {
-    "post_id": "1ypxfcw",
-    "platform": "Reddit",
-    "source": "r/artistforhire",
-    "author": "u/Eidomancer",
-    "title": "[Hiring] 3D Sculptor to do repairs / minor tweaks for SLA printing",
-    "content": "[Hiring] 3D Sculptor to do repairs / minor tweaks for SLA printing\n\nAs the title says, I have a group of 3D files that have been ripped from various digital sources. However these are not \"designed\" to be run on a 3D printer, they were not really intended for the physical world. Therefor they have errors, non-manifold issues and - more critically - internal gaps that cannot exist in a printed product.\n\nYes, I know there are many AI tools that will auto-fix them for me . . . except they can't. The machine cannot comprehend what is a valid physical shape and what is a digital one. A **human** knows that you cannot print an internal gap or an antenna that is only 0.0001mm thick. But the AI can never comprehend this, it has no **actual** intelligence. Also, frankly, I would much rather a human do the work.\n\nI'm not asking for anything extremely fancy or a large commitment of time. I would expect even a learning sculptor to be able to fix most of these in a couple hours. I'm willing to offer $100-150 blindly but open to discuss if necessary.\n\nHappy to answer any questions, just send me a DM! Plus for those who understand how SLA printing works and if you like giant robots.",
-    "url": "https://reddit.com/r/artistforhire/comments/1ypxfcw/hiring_3d_sculptor_to_do_repairs_minor_tweaks_for/",
-    "quality": "High Quality",
-    "budget": "$100-150",
-    "created_at": "2026-12-21T04:05:11Z"
   }
 ]
