@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yvhuh9",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Foreign_Lead4048",
+    "title": "[PAID] Senior Unreal Engine Developer (C++), Open World Survival Game, Remote, 12-month contract, EUR 7,500 per month",
+    "content": "[PAID] Senior Unreal Engine Developer (C++), Open World Survival Game, Remote, 12-month contract, EUR 7,500 per month\n\nPixelsDesign is looking for a Senior Unreal Engine Developer to work on Kinhenge, a game we are developing for our client Edos Interactive.\n\nKinhenge is an online survival game for PC that starts in the Stone Age. Players do not play a hero, they play a bloodline: they hunt, craft, build villages, fight and raise heirs on a persistent 4 x 4 km island, on dedicated servers. The release is planned for June 2027.\n\n**What you will do**\n\n- Develop and maintain gameplay systems in C++ and Blueprints: survival, crafting, building, combat and NPC behaviour.\n- Keep the open world within its performance budget on CPU, GPU, memory and streaming.\n- Write replicated gameplay code for dedicated servers.\n- Profile, find bottlenecks and fix them before they reach the players.\n- Work every day with designers, artists and other programmers, and review code with the team.\n- Write clean, documented code that other people can maintain.\n\n**What we are looking for**\n\n- At least 5 years of professional experience with Unreal Engine, including UE5.\n- Strong C++ and a solid knowledge of the Unreal gameplay framework.\n- Proven experience with performance in open worlds: World Partition, streaming, LOD, Nanite, Lumen.\n- Confident use of Unreal Insights and the other profiling tools.\n- Experience with multiplayer replication and dedicated servers.\n- Good habits with version control and team workflows.\n- Good written and spoken English.\n- Autonomy, reliability and clear communication in a remote team.\n\n**Nice to have**\n\n- At least one shipped PC or console title.\n- Experience with survival, sandbox or MMO games.\n- Gameplay Ability System, Mass, State Tree or PCG.\n- Experience with Steam and Epic Online Services.\n\n**Please note**\n\n- The use of generative AI is not permitted in this role. AI tools may be used only for debugging, automation and similar technical support tasks.\n\n**What we offer**\n\n- 12-month contract, fully remote.\n- EUR 7,500 gross per month.\n- EUR 500 per month for general expenses.\n- Health, vision and dental care.\n\n**How to apply**\n\nSend your CV, your portfolio or code samples and a short description of the open world or multiplayer work you are most proud of to info@pixelsdesign.it, with the subject \"Unreal Engine Developer, Kinhenge\".\n\nThe position is open to people of any gender, age and nationality.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yvhuh9/paid_senior_unreal_engine_developer_c_open_world/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-28T09:54:49Z"
+  },
+  {
     "post_id": "1yvgr2j",
     "platform": "Reddit",
     "source": "r/starvingartists",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-22T16:11:38Z"
-  },
-  {
-    "post_id": "1yr31qn",
-    "platform": "Reddit",
-    "source": "r/HungryArtists",
-    "author": "u/Informal_Pickle3962",
-    "title": "[hiring] traditional Calvin and Hobbes watercolor red wagon scene (no digital)",
-    "content": "[hiring] traditional Calvin and Hobbes watercolor red wagon scene (no digital)\n\nLooking for a traditional ink and watercolor painting on paper (**no digital**), replicating the Calvin and Hobbes red wagon pose with 1 adult and 1 dog, shipped physical original. Would love to see examples of previous work to make sure we’re a match. Thank you in advance! \n\nTimeline: completed by march 15\n\nNo digital, hand-painted only in bill watterson style\n\n8x10-11x14\n\nBudget: looking to stay between $150 and $300 - up for discussion pending right fit",
-    "url": "https://reddit.com/r/HungryArtists/comments/1yr31qn/hiring_traditional_calvin_and_hobbes_watercolor/",
-    "quality": "High Quality",
-    "budget": "$150",
-    "created_at": "2026-12-22T15:28:49Z"
   }
 ]
