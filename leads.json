@@ -1,5 +1,29 @@
 [
   {
+    "post_id": "1yvuzcd",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Isvaelin",
+    "title": "[Hiring] 2D Game Artist $500 Vertical Slice Pack (Semi Realistic Dark Fantasy\\ Warcraft III Style, Godot)",
+    "content": "[Hiring] 2D Game Artist $500 Vertical Slice Pack (Semi Realistic Dark Fantasy\\ Warcraft III Style, Godot)\n\nHey everyone, first time doing this so if something is off meta please lemme know lol. \n\nI’m developing a 2D top-down (*3/4 bird’s-eye*) horde-survival ARPG / RTS hybrid in **Godot 4** inspired by *Warcraft III* and *They Are Billions*. Setting is basically a medieval fantasy zombie apocalypse brought about by a Vampire Lord. But you're defending 7 idyllic Kingdoms, the last vestiges of all that is good in the world. I want it to feel dark and gritty but you can see some beauty worth fighting for too.\n\nI’m looking to commission a **$500 fixed-budget starter pack / vertical slice** to lock down the game’s visual direction. If the style and workflow click, there’s potential for more paid packs down the line.\n\n# Art Style\n\n* **Core Vibe:** Classic early-2000s Western dark fantasy / stylized realism- gritty painterly brushwork, heavy ambient occlusion, tarnished steel, weathered stone, and scratched armor, accented with saturated emissive magic (fel green, arcane violet, molten orange, holy gold).\n* **Proportions:** Heroic, chunky silhouettes (broad shoulders, oversized pauldrons/weapons) that read clearly from a 3/4 top-down camera. Grounded anatomy, serious tone.\n* **References:** *Warcraft III: Reign of Chaos / Frozen Throne* (Samwise Didier / Chris Metzen era), *Warhammer Fantasy* codex art, *Darksiders*, *Grim Dawn*.\n* **Avoid:** *Clash Royale* / *Brawl Stars* / *AFK Arena* style, chibi, anime, or flat pastel vector art. I don't want it to look Cartoony. \n\n# Scope for This $500 Pack (Vertical Slice)\n\nIdle 2-4 Frames\n\nWalk 4-6 Frames\n\nAttack 4 Frames\n\nDeath 3-4 frames\n\nTotal 13-18 Frames each For Hero/ Units\n\nNote: Rigged/cutout 2D animation (Spine/Live2D/etc.) exported to PNG sprite sheets is totally welcome if it hits the same painterly look- just keep the final output as clean RGBA sheets.\n\n* **1 Player Hero: Holy Priestess** \\[main player-controlled VIP that all players must defend or the run fails\\] with a magic missile attack. Sprite sheet with `idle`, `walk`, `attack`, `death`. Most important piece of scope (quality++)\n* **1 Unit**: **Shambling Zombie**: sprite sheets with `idle`, `walk`, `attack`, `death`. For Shambling Zombie note: 10k+ will be rendered on-screen at once, so prioritize bold silhouette readability and high-contrast edges over tiny surface details.\n* **1 Building** (**Fortification Wall Tile** \\[square, can be used to make walled off chokepoints\\]): single static cropped PNG (3/4 top-down).\n* **4 UI Icons** (square `128x128` ability/hotkey icons). Heal Spell, Bombardment Spell, Recruit Archer, Revive Hero Spell\n\n# Technical Deliverables (Godot-Ready)\n\n* **Format:** Lossless **PNG-32 (RGBA)**, transparent background, straight alpha, no baked ground shadows, lowercase `snake_case` filenames.\n* **Units:** Uniform grid sprite sheets (one animation per row: `idle`, `walk`, `attack`, `death`), zero extra padding, consistent power-of-two cell size (`128x128` or `256x256`), **bottom-center foot anchor**, all facing **right**.\n* **Team-Color Mask:** Separate grayscale mask PNG for cloaks/shields/banners so we can tint faction colors via shader.\n* **Quick** `README.txt`**:** Cell dimensions, row order, frame counts, suggested FPS, and ground-anchor Y-offset.\n\n# Budget &amp; Payment\n\n* **$500 USD total** (fixed price for the starter pack above). Milestone payment available (e.g., 50% on approved roughs/lineart, 50% on final PNGs).\n* This is a commercial work-for-hire commission. I receive full commercial ownership and rights to use/modify the art in the game and marketing. You're welcome to display the finished pieces in your portfolio.\n\n# How to Apply\n\nPlease comment or DM with:\n\n1. A link to your **portfolio** (gritty/painterly fantasy characters, creatures, or top-down sprites preferred).\n2. Confirmation that the scope fits **$500**.\n3. Your estimated **turnaround time**.\n\nThanks!",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yvuzcd/hiring_2d_game_artist_500_vertical_slice_pack/",
+    "quality": "High Quality",
+    "budget": "$500",
+    "created_at": "2026-12-28T19:48:25Z"
+  },
+  {
+    "post_id": "1yvuyzc",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/Drakentand",
+    "title": "[PAID] Illustrator for about 30 historical card illustrations (mostly ancient Rome), painterly realism, budget about €3000",
+    "content": "[PAID] Illustrator for about 30 historical card illustrations (mostly ancient Rome), painterly realism, budget about €3000\n\nHi, I am making a game (Hand of Ages) where the art is historical, covering all time periods and a wide variety of nations and cultures. Currently I use public domain art as a placeholder, but this is to be replaced, some of it or a lot of it depending on how things evolve. The issue with the current art is that it doesn't fit together well. For some cards it is very hard to find art at all, and for others I can find art but it's too busy, like a scene with 10 people in it.\n\nI am looking for an artist who wants to make cards for the demo of the game. The demo features mostly ancient Roman cards; for example, a ballista is a card for which I found no good public art. The demo has 65ish cards in total, but probably 35 or so can stay public domain, at least for now. Maybe if the launch goes really well we can change the remaining cards too, but that's for much later. So basically: 30 cards, mostly from antiquity, mostly Romans.\n\nMy budget for this is roughly €3000. You can mention a higher number and we'll see, but this is my estimate of what I am willing to spend at most.\n\nThe style is not 100% decided, but I am leaning towards painterly realism in the manner of a gouache illustration or a loose oil sketch: visible brushwork, real light and shadow, no outlines, a serious tone (not cartoon, not anime, not glossy fantasy). Each card is one big subject with a quiet, suggested background, because the picture is shown very small on the board (about 200 pixels wide) and has to read at that size. Digital is fine as long as it looks painted. Obviously no AI is to be used.\n\nThe pictures are landscape (wider than tall), roughly 6:5. I would need them at about 3000 pixels wide, with the subject in the middle and some spare background on all sides, because the card frame may still change.\n\nWhy this style: it sits well next to the public domain paintings that stay in the game. If you have a different style that you think would work, feel free to show me.\n\nHere is the game, where you can see how the card illustrations look right now: https://store.steampowered.com/app/5652310/Hand_of_Ages/\n\nSo that's the demo. There is potential for more card commissions afterwards, depending on how the game performs\nI would need full commercial rights to the illustrations, including use in marketing. You can of course show them in your portfolio.\n\nWe can discuss other details later, like the briefing I give you for each card (the historical details that need to be right, and so on).\n\nTo reply: please send a link to your portfolio (historical or realistic work if you have it), your price per illustration, and how many you could do per month.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yvuyzc/paid_illustrator_for_about_30_historical_card/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-28T19:48:00Z"
+  },
+  {
     "post_id": "1yvur1q",
     "platform": "Reddit",
     "source": "r/artistforhire",
@@ -2374,29 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-23T10:54:47Z"
-  },
-  {
-    "post_id": "1yrp3hf",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/Captain0010",
-    "title": "[PAID] Looking for a 3D artist to model the MAIN monster for my horror game",
-    "content": "[PAID] Looking for a 3D artist to model the MAIN monster for my horror game\n\nHello,\n\nI'm working on a yet announced game and I'm looking for a 3D artists to design the main monster in the game. Currently the is in a pre-demo stage. I have very good references and ideas that are easy to understand. No animation or rigging required. Please DM me or leave a comment and I will contact you if interested",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yrp3hf/paid_looking_for_a_3d_artist_to_model_the_main/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-23T09:17:30Z"
-  },
-  {
-    "post_id": "1yrofqj",
-    "platform": "Reddit",
-    "source": "r/artcommissions",
-    "author": "u/KTYLN",
-    "title": "[Hiring] Looking for art of my three webcomic characters to use for merchandising (ForthWall shop) - Budget $200USD",
-    "content": "[Hiring] Looking for art of my three webcomic characters to use for merchandising (ForthWall shop) - Budget $200USD\n\nHi! As the title says, I have a webcomic and would love to get art that I can use as stickers or posters for my comic's shop of the characters! While I also have some art that I made myself but would moreso like a variety of styles on the shop, and am not opposed to working with multiple artists for this project :).\n\nNO Hyper-realism, Semi-realism, and pixel art please. Cartoon-like and anime-like preferred.\n\nWhile the overall budget is $200, I would like someone who is comfortable with working me via payment plan, either through PayPal or directly on VGen if that is preferred.\n\nI would also like it if you're comfortable with reading character bios and making art based on the personality and context you read from said bios. Of course with guidance and feedback!\n\nIf you're interested, please:\n\n\\- Comment a link to your portfolio or examples of your work\n\n\\- What you can offer at this price, and your overall prices\n\n\\- If you're comfortable with discussing payment plans\n\n\\- TAT. I don't have a specific deadline and I'm in no rush, but I would love proactive updates. I've been burned way too many times 🥲",
-    "url": "https://reddit.com/r/artcommissions/comments/1yrofqj/hiring_looking_for_art_of_my_three_webcomic/",
-    "quality": "High Quality",
-    "budget": "$200",
-    "created_at": "2026-12-23T08:34:17Z"
   }
 ]
