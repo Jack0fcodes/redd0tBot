@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yw5yjg",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/FloatingInStocks",
+    "title": "[PAID] Seeking quotes for pretty stylized 3D characters, a camp store and a camper in Unity (no AI)",
+    "content": "[PAID] Seeking quotes for pretty stylized 3D characters, a camp store and a camper in Unity (no AI)\n\nSup yall! \n\nI am making Sneaky Pete, a top-down campground game. Pete lives in a camper named Daisy, and he’s trying to scrape together enough money to keep his spot. One of the first people he deals with is Alder, the beaver who runs Trail Supply.\n\n\n\nI’m looking for a 3D artist to make original, game-ready models for a paid commission. I attached screenshots, and I like the warm colors and chunky shapes, and I want the characters to be recognizable even when the camera is pulled back. This is a 2.5d camera style as well.\n\n  \nand if you could point me to any other places I might find someone!\n\n\n\nWhat would you charge in USD to make any of these I am fairly new to the 3D commisions and animations world. \n\n\n\n\\- An animal NPC like Alder. Please price the model and fitting it to our existing animations separately.\n\n\\- A human camper, plus the cost of an extra outfit using the same rig.\n\n\\- The exterior of Alder’s Trail Supply, including the sign and porch.\n\n\\- Daisy, the camper van exterior.\n\n\\- bramble the bear\n\n\\- etc\n\n\n\nIf you also make interiors, I’d love a separate estimate for the inside of the shop or camper. It’s fine to quote just one item.\n\n\n\nI’d like models that work in Unity 6 URP, with textures, materials and editable source files. Please include your turnaround time, revisions and whether commercial use in the game and its marketing is included.\n\n\n\nPLEASE \\*No generative AI\\* at any stage, including concepts, modeling or textures. Please share two relevant portfolio examples and, if you have one, a wireframe or process shot from past work. No unpaid test needed.\n\n\n\n\n\nReferences that I like: Alder and Bramble use adapted meshes and textures from \\[Pots the Raccoon by Lemon Leon\\](https://sketchfab.com/3d-models/pots-the-raccoon-2b3b6a5abe784dfe816fec5bf62542c2) (\\[CC BY 4.0\\](https://creativecommons.org/licenses/by/4.0/)). Changes include proportions, outfits, accessories, rigging and animation.",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yw5yjg/paid_seeking_quotes_for_pretty_stylized_3d/",
+    "quality": "Medium",
+    "budget": "Unknown",
+    "created_at": "2026-12-29T03:57:19Z"
+  },
+  {
     "post_id": "1yw389x",
     "platform": "Reddit",
     "source": "r/gameDevClassifieds",
@@ -2386,17 +2398,5 @@
     "quality": "Medium",
     "budget": "Unknown",
     "created_at": "2026-12-23T23:20:36Z"
-  },
-  {
-    "post_id": "1ys6so5",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/6YearsInTheJoint",
-    "title": "[PAID] Seeking 2D pixel artist for Rimworld sprites",
-    "content": "[PAID] Seeking 2D pixel artist for Rimworld sprites\n\nLooking for a 2D pixel artist with experience in creating sprites for Rimworld items, including weapons, armour and miscellanous items.",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1ys6so5/paid_seeking_2d_pixel_artist_for_rimworld_sprites/",
-    "quality": "Medium",
-    "budget": "Unknown",
-    "created_at": "2026-12-23T23:10:34Z"
   }
 ]
