@@ -1,5 +1,17 @@
 [
   {
+    "post_id": "1yzakpb",
+    "platform": "Reddit",
+    "source": "r/gameDevClassifieds",
+    "author": "u/QuantityCivil3845",
+    "title": "[PAID] [NSFW] Looking for 2d Background Artist for an RPG Game",
+    "content": "[PAID] [NSFW] Looking for 2d Background Artist for an RPG Game\n\nI have a WIP game and need a new BG artist to assist with working on backgrounds for the game. **The important thing is to match the style exactly as I'm trying to avoid contrasting art styles within the game.** \n\n(The game is also NSFW, so being comfortable with Adult content is necessary...)\n\nBudget is $1000 max per background.\n\n**Applicants without portfolio's will be ignored.**\n\nThanks!\n\n**EXACT Art Style References (Would need to mimic the style below)**\n\nhttps://preview.redd.it/7x1orr9f17bi1.png?width=3840&amp;format=png&amp;auto=webp&amp;s=595518b5c2d664f16bedeb7cb50bfec1cd3f5dda\n\nhttps://preview.redd.it/7kd8phig17bi1.png?width=5760&amp;format=png&amp;auto=webp&amp;s=2d4a8a998b45e67ed6f6b8f518d59565ae0ca63a",
+    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yzakpb/paid_nsfw_looking_for_2d_background_artist_for_an/",
+    "quality": "High Quality",
+    "budget": "$1000",
+    "created_at": "2027-01-02T01:28:02Z"
+  },
+  {
     "post_id": "1yz8180",
     "platform": "Reddit",
     "source": "r/artcommissions",
@@ -2386,17 +2398,5 @@
     "quality": "High Quality",
     "budget": "$150",
     "created_at": "2026-12-27T20:40:04Z"
-  },
-  {
-    "post_id": "1yv197d",
-    "platform": "Reddit",
-    "source": "r/gameDevClassifieds",
-    "author": "u/Virtual_Machine_9494",
-    "title": "[PAID] Looking for SFX designer for juicy incremental Bingo roguelike (3/4 sound effect )",
-    "content": "[PAID] Looking for SFX designer for juicy incremental Bingo roguelike (3/4 sound effect )\n\nHey everyone!\n\n\n\nI'm finishing up Call It A Bingo!, an incremental roguelike deck-builder with a cozy pixel-art / tabletop vibe, inspired by CloverPit and Scritchy Scratchy. The game is about 80% done and plays great, and now I need to upgrade the placeholder audio with cohesive, satisfying sound effects.\n\n\n\nI'm looking for a sound designer experienced with casual/arcade UI, tactile foley, and juicy reward SFX (not music or orchestral/cinematic trailers).\n\n\n\n \\##### Scope (starting with 3–4 core SFX) #####\n\n\\- Bingo Jingle (1–2s): Exciting, congratulatory jingle that teases an incoming payout when a row/column is completed.\n\n\\- Bingo Sequence (2 short SFX): 1 money pop-up sound + 1 bonus effect pop-up sound. These are the highlight of the game—they need to sound super gratifying when played rapidly back-to-back while pitching up (similar to CloverPit).\n\n\\- Stamp SFX (optional, let me know your rate) :Short, juicy ticket-stamp sound with 3–5 subtle variations. It plays very frequently and can overlap/automate later in the game, so it must stay pleasant and never get grating.\n\n\n\n(If we're a great fit, I may have a few more SFX to add down the line.)\n\n\n\n\\##### Budget &amp; Deliverables #####\n\n\\- Budget: Around $40–$80 for the core sounds (flexible depending on experience and whether we include the stamp variations).\n\n\\- Format: \\`.wav\\` files (44.1 or 48 kHz), zero leading silence, full commercial license included.\n\n\\- Revisions: 1–2 quick rounds of feedback.\n\n\n\n\\##### How to apply #####\n\nPlease comment or DM with a short link to UI / casual / arcade / casino SFX you've made (please skip orchestral or horror/cinematic reels) and your rough rate. I'll share a short gameplay video and my brief doc with anyone who looks like a good fit!\n\n\n\nThanks!",
-    "url": "https://reddit.com/r/gameDevClassifieds/comments/1yv197d/paid_looking_for_sfx_designer_for_juicy/",
-    "quality": "High Quality",
-    "budget": "$40-80",
-    "created_at": "2026-12-27T19:52:11Z"
   }
 ]
